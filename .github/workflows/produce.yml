@@ -113,8 +113,12 @@ jobs:
 
       - name: System packages (ffmpeg, sandbox)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg bubblewrap socat >/dev/null
+          # the Ubuntu mirrors fail now and then: try three times before giving up
+          for try in 1 2 3; do
+            sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg bubblewrap socat >/dev/null && break
+            [ "$try" = 3 ] && { echo "::error::apt-get failed three times"; exit 1; }
+            sleep 30
+          done
           ffmpeg -hide_banner -version | head -1
           # Claude Code runs every subprocess inside its sandbox (CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=1 below: the
           # token never reaches a subprocess); the sandbox needs bubblewrap and socat. Ubuntu 24.04 blocks
@@ -225,7 +229,8 @@ jobs:
         timeout-minutes: 240
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"    # best effort: keep the token out of tool subprocesses
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: "1"
+          TOPIC_BANK_FILE: ${{ runner.temp }}/trends/topic_bank.json   # toon/check.py: no unused bank entry in the files    # best effort: keep the token out of tool subprocesses
           DISABLE_AUTOUPDATER: "1"
           BASH_DEFAULT_TIMEOUT_MS: "600000"
           BASH_MAX_TIMEOUT_MS: "3600000"
@@ -303,12 +308,26 @@ jobs:
           size=$(stat -c %s "$GITHUB_WORKSPACE/producer.patch")
           [ "$size" -lt 3000000 ] || { echo "::error::patch too large ($size bytes)"; exit 1; }
           echo "patch: $(git diff --cached --name-only | wc -l) files, $size bytes"
-          # the patch becomes public: it may name the one bank entry it used, not quote the private bank
+          # the patch becomes public: it may name the bank entry it made (and episodes already made, which are
+          # public), but not the entries still to come. Counts only; the names stay out of this log.
           if [ -f "$RUNNER_TEMP/trends/topic_bank.json" ]; then
-            quoted=$(python3 -c 'import json,sys; t=json.load(open(sys.argv[1]))["topics"]; p=open(sys.argv[2],encoding="utf-8",errors="replace").read(); print(sum(1 for x in t if x["id"] in p or x["question"] in p))' \
-                     "$RUNNER_TEMP/trends/topic_bank.json" "$GITHUB_WORKSPACE/producer.patch")
-            [ "$quoted" -le 3 ] || { echo "::error::the patch quotes $quoted entries of the private topic bank"; exit 1; }
-            echo "topic bank entries named in the patch: $quoted"
+            git show HEAD:engine/toon/episodes.json > "$RUNNER_TEMP/ledger_before.json"
+            python3 - "$RUNNER_TEMP/trends/topic_bank.json" "$GITHUB_WORKSPACE/producer.patch" "$RUNNER_TEMP/ledger_before.json" engine/toon/episodes.json "$VID" <<'PY'
+          import json, sys
+          bank, patch, before, after, vid = sys.argv[1:6]
+          topics = json.load(open(bank, encoding="utf-8"))["topics"]
+          text = open(patch, encoding="utf-8", errors="replace").read()
+          public, mine = set(), {vid}
+          for e in json.load(open(before, encoding="utf-8"))["episodes"]:
+              public.update(x for x in (e.get("id"), e.get("bank_id")) if x)
+          for e in json.load(open(after, encoding="utf-8"))["episodes"]:
+              if e.get("id") == vid and e.get("bank_id"): mine.add(e["bank_id"])
+          named = [t["id"] for t in topics if (t["id"] in text or t["question"] in text) and t["id"] not in public and t["id"] not in mine]
+          print(f"unused topic bank entries named in the patch: {len(named)}")
+          if len(named) > 2:
+              print(f"::error::the patch names {len(named)} entries of the private topic bank that have not been made")
+              sys.exit(1)
+          PY
           fi
 
       - name: Gate (is everything there and consistent?)
@@ -350,8 +369,12 @@ jobs:
           node-version: "22"
       - name: System packages (ffmpeg)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          # the Ubuntu mirrors fail now and then: try three times before giving up
+          for try in 1 2 3; do
+            sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg >/dev/null && break
+            [ "$try" = 3 ] && { echo "::error::apt-get failed three times"; exit 1; }
+            sleep 30
+          done
       - name: Restore node_modules cache
         id: c-node
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -404,8 +427,12 @@ jobs:
           python-version: "3.12"
       - name: Tools (ffmpeg, numpy, pillow)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          # the Ubuntu mirrors fail now and then: try three times before giving up
+          for try in 1 2 3; do
+            sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg >/dev/null && break
+            [ "$try" = 3 ] && { echo "::error::apt-get failed three times"; exit 1; }
+            sleep 30
+          done
           grep -E '^(numpy|pillow)==' engine/requirements.txt > "$RUNNER_TEMP/req.txt"
           python -m pip install -q -r "$RUNNER_TEMP/req.txt"
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2

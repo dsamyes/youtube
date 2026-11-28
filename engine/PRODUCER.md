@@ -38,7 +38,8 @@ And read the topic bank, if your prompt names one (it is the channel's private r
 repository): what has been found to win on this channel and in this niche (`what_wins`), what is never made
 (`never`), and a ranked list of vetted scenarios with the evidence for each. Whatever you write goes public, so
 never copy the bank and never list entries you did not use (not in `rejected` either): name only the one you
-made. With no bank, pick from the trend file alone. The topic has to be one a viewer cannot scroll past. Test
+made (episodes already made are public and may be named; `toon/check.py` reports any unused entry it finds in
+your files). With no bank, pick from the trend file alone. The topic has to be one a viewer cannot scroll past. Test
 every candidate:
 
 - Has the viewer sat in this place or asked himself this question (a plane seat, an elevator, a car, a kitchen)?

@@ -80,8 +80,12 @@ jobs:
           node-version: "22"
       - name: System packages (ffmpeg, bubblewrap)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg bubblewrap socat >/dev/null
+          # the Ubuntu mirrors fail now and then: try three times before giving up
+          for try in 1 2 3; do
+            sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg bubblewrap socat >/dev/null && break
+            [ "$try" = 3 ] && { echo "::error::apt-get failed three times"; exit 1; }
+            sleep 30
+          done
           if bwrap --ro-bind / / --dev /dev --proc /proc true 2>/dev/null; then echo "bwrap: works as installed"; else
             echo "bwrap: blocked by the user-namespace restriction, lifting it"
             sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0

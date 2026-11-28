@@ -41,8 +41,12 @@ jobs:
           node-version: "22"
       - name: System packages (ffmpeg)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          # the Ubuntu mirrors fail now and then: try three times before giving up
+          for try in 1 2 3; do
+            sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg >/dev/null && break
+            [ "$try" = 3 ] && { echo "::error::apt-get failed three times"; exit 1; }
+            sleep 30
+          done
           ffmpeg -hide_banner -version | head -1
       - name: Restore venv cache
         id: c-venv

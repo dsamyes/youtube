@@ -167,6 +167,36 @@ def check_authoring(vid: str, vdir: Path) -> None:
         if len(prod) > 1: err(f"ledger: more than one episode has status 'produced': {prod}")
 
 
+def check_bank(vid: str, vdir: Path) -> None:
+    """Everything written for a video becomes public. When the private topic bank is at hand (TOPIC_BANK_FILE, set
+    only while the producer works), no entry of it that has not been made may be named in the video's files."""
+    import os
+    path = os.environ.get("TOPIC_BANK_FILE", "")
+    if not path or not Path(path).is_file(): return
+    try:
+        topics = json.loads(Path(path).read_text(encoding="utf-8"))["topics"]
+        eps = json.loads((ROOT / "toon" / "episodes.json").read_text(encoding="utf-8")).get("episodes", [])
+    except Exception:
+        return
+    public, mine = set(), {vid}
+    for e in eps:
+        (mine if e.get("id") == vid else public).update(x for x in (e.get("id"), e.get("bank_id")) if x)
+    files = [f for d in (vdir, ROOT / "remotion" / "src" / "videos" / vid) if d.is_dir() for f in d.rglob("*")
+             if f.is_file() and f.suffix in (".json", ".md", ".ts", ".tsx", ".py", ".srt", ".txt")]
+    files.append(ROOT / "toon" / "episodes.json")
+    hits: dict[str, set[str]] = {}
+    for f in files:
+        try: text = f.read_text(encoding="utf-8", errors="replace")
+        except Exception: continue
+        if f.name == "episodes.json":                      # only this video's own entry is new
+            text = json.dumps([e for e in eps if e.get("id") == vid])
+        for t in topics:
+            if t["id"] in public or t["id"] in mine: continue
+            if t["id"] in text or t["question"] in text: hits.setdefault(t["id"], set()).add(f.name)
+    for tid, where in sorted(hits.items()):
+        err(f"topic bank: the unused entry '{tid}' is named in {', '.join(sorted(where))}; your files become public, so take it out (name only the entry you made)")
+
+
 def check_final(vid: str, vdir: Path) -> None:
     plan = load(vdir / "shots.json", "shots") or {}
     total = int(plan.get("total_frames", 0))
@@ -207,6 +237,7 @@ def main() -> None:
     vid = args[0]; vdir = ROOT / "videos" / vid
     if not vdir.is_dir(): sys.exit(f"check FAILED: {vdir} does not exist")
     (check_final if "--final" in sys.argv else check_authoring)(vid, vdir)
+    if "--final" not in sys.argv: check_bank(vid, vdir)
     for w in warns: print(f"warning: {w}")
     for e in errs: print(f"PROBLEM: {e}")
     if errs: print(f"check FAILED: {len(errs)} problem(s)"); sys.exit(1)
