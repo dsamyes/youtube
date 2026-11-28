@@ -24,6 +24,15 @@ def err(m: str) -> None: errs.append(m)
 def warn(m: str) -> None: warns.append(m)
 
 
+# The format's numbers live in toon/config.json ("format"); these are the values of the first format (66-second shorts).
+FMT = {"name": "v1", "seconds": [55, 68], "pace": [3.45, 3.95], "words": [200, 250], "lines": [14, 18], "first_line_max_words": 99,
+       "shots": [16, 24], "places": [3, 6], "events_min": 20, "captions": False, "title_not_what_if": False}
+try:
+    FMT.update(json.loads((ROOT / "toon" / "config.json").read_text(encoding="utf-8")).get("format", {}))
+except Exception:
+    pass
+
+
 def load(p: Path, what: str):
     if not p.exists():
         err(f"{what}: missing {p.relative_to(ROOT)}"); return None
@@ -68,8 +77,11 @@ def check_authoring(vid: str, vdir: Path) -> None:
         if v.get("provider") != "kokoro": err("script.json: voice.provider must be 'kokoro' (the free voice)")
         lines = [l if isinstance(l, str) else str(l.get("text", "")) for l in script.get("lines", [])]
         n = sum(words_of(l) for l in lines)
-        if not 14 <= len(lines) <= 18: err(f"script: {len(lines)} lines (want 14 to 18)")
-        if not 200 <= n <= 250: err(f"script: {n} words (want 205 to 245)")
+        (l0, l1), (w0, w1) = FMT["lines"], FMT["words"]
+        if not l0 <= len(lines) <= l1: err(f"script: {len(lines)} lines (want {l0} to {l1})")
+        if not w0 <= n <= w1: err(f"script: {n} words (want {w0} to {w1})")
+        if lines and words_of(lines[0]) > FMT["first_line_max_words"]:
+            err(f"script: the first line has {words_of(lines[0])} words (the hook is at most {FMT['first_line_max_words']})")
         if not any(re.search(r"\byou see\b", l, re.I) for l in lines): warn("script: no 'You see,' pivot")
         if re.search(r"\b(subscribe|like and|comment below|follow for)\b", " ".join(lines), re.I): err("script: contains a call to action")
         if re.search(r"\d", " ".join(lines)): err("script: write numbers as spoken words, no digits")
@@ -79,9 +91,10 @@ def check_authoring(vid: str, vdir: Path) -> None:
     dur = wav_seconds(vdir / "voice" / "voice.wav")
     if dur is None: err("voice: voice/voice.wav is missing or unreadable (run toon/voice.py)")
     if words and dur:
-        if not 55 <= dur <= 68: err(f"voice: {dur:.1f} s long (want 55 to 68)")
+        (d0, d1), (p0, p1) = FMT["seconds"], FMT["pace"]
+        if not d0 <= dur <= d1: err(f"voice: {dur:.1f} s long (want {d0} to {d1})")
         wps = len(words) / dur
-        if not 3.45 <= wps <= 3.95: err(f"voice: pace {wps:.2f} words/s (want 3.5 to 3.9)")
+        if not p0 <= wps <= p1: err(f"voice: pace {wps:.2f} words/s (want {p0 + 0.05:.1f} to {p1 - 0.05:.1f})")
         if abs(words[-1]["e"] - dur) > 1.0: err("voice: words.json does not match voice.wav (run toon/voice.py again)")
         if any(b["s"] < a["s"] for a, b in zip(words, words[1:])): err("voice: words.json is not in time order")
         if lines and vlines and len(vlines.get("lines", [])) != len(lines): err("voice: lines.json is older than script.json (run toon/voice.py again)")
@@ -94,7 +107,8 @@ def check_authoring(vid: str, vdir: Path) -> None:
     if plan:
         total, shots = int(plan.get("total_frames", 0)), plan.get("shots", [])
         if plan.get("fps") != 30: err("shots.json: fps must be 30")
-        if not 16 <= len(shots) <= 24: err(f"shots.json: {len(shots)} shots (want 16 to 24)")
+        s0, s1 = FMT["shots"]
+        if not s0 <= len(shots) <= s1: err(f"shots.json: {len(shots)} shots (want {s0} to {s1})")
         at = 0
         for i, s in enumerate(shots, 1):
             miss = [k for k in ("id", "a", "b", "place", "what") if k not in s]
@@ -107,9 +121,10 @@ def check_authoring(vid: str, vdir: Path) -> None:
             at = s["b"]
         if at != total: err(f"shots.json: shots end at {at} but total_frames is {total}")
         if dur and not 0.2 <= total / 30 - dur <= 1.2: err(f"shots.json: total_frames gives {total / 30:.2f} s, the voice is {dur:.2f} s (want 0.3 to 1.0 s of tail)")
-        if not 3 <= len(plan.get("places", {})) <= 6: warn(f"shots.json: {len(plan.get('places', {}))} places (3 to 5 is the sweet spot)")
+        q0, q1 = FMT["places"]
+        if not q0 <= len(plan.get("places", {})) <= q1: warn(f"shots.json: {len(plan.get('places', {}))} places ({q0} to {q1} is the sweet spot)")
         ev = plan.get("events", [])
-        if len(ev) < 20: err(f"shots.json: only {len(ev)} sound events (the example has 55)")
+        if len(ev) < FMT["events_min"]: err(f"shots.json: only {len(ev)} sound events (want at least {FMT['events_min']}: one per visible action)")
         for e in ev:
             if not isinstance(e.get("f"), int) or not 0 <= e["f"] < max(total, 1) or not e.get("type"): err(f"shots.json: bad event {e}"); break
             if "to" in e and not e["f"] < e["to"] <= total: err(f"shots.json: bad event range {e}"); break
@@ -131,6 +146,8 @@ def check_authoring(vid: str, vdir: Path) -> None:
     entry = pdir / "entry.tsx"
     if not entry.exists(): err(f"picture: {entry.relative_to(ROOT)} is missing")
     elif not re.search(r"""id=["']Short["']""", entry.read_text(encoding="utf-8")): err("picture: entry.tsx must register the composition id \"Short\"")
+    elif FMT["captions"] and not re.search(rf"videos/{re.escape(vid)}/voice/words\.json", entry.read_text(encoding="utf-8")):
+        err(f"picture: entry.tsx must import videos/{vid}/voice/words.json and pass it as `captions` (the kit burns the narration in; see the template)")
     src = "".join(p.read_text(encoding="utf-8", errors="ignore") for p in pdir.glob("*.ts*")) if pdir.exists() else ""
     if pdir.exists() and len(src) < 8000: err("picture: the video folder is still close to the empty template")
     if re.search(r"https?://(?!www\.w3\.org)", src): err("picture: source code must not load anything from the network")
@@ -148,6 +165,8 @@ def check_authoring(vid: str, vdir: Path) -> None:
         t = str(md.get("title", ""))
         if not 15 <= len(t) <= 60: err(f"metadata: title is {len(t)} characters (want 15 to 60)")
         if re.search(r"\b[A-Z]{4,}\b", t): err("metadata: no ALL CAPS words in the title")
+        if FMT["title_not_what_if"] and re.match(r"\s*what\s+if\b", t, re.I):
+            err("metadata: the title must be a statement or a How/Why promise, not 'What If ...?' (see PRODUCER.md section 8)")
         d = str(md.get("description", ""))
         if "Sources" not in d: err("metadata: description lacks the Sources block")
         if "computed in code and checked" not in d: err("metadata: description lacks the disclosure line")

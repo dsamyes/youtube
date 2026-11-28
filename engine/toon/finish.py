@@ -56,6 +56,9 @@ def main() -> None:
     qa_meta = {"shots": [{"id": s["id"], "a": s["a"], "b": s["b"]} for s in shots["shots"]],
                "planned": [[f, f + 4] for f in flashes] + [[int(f), int(f) + 1] for f in shots.get("planned_pops", []) or []],
                "xfade": [[next(s["a"] for s in shots["shots"] if s["id"] == int(k)) - v // 2, next(s["a"] for s in shots["shots"] if s["id"] == int(k)) + v // 2] for k, v in shots.get("xfade", {}).items()]}
+    entry = ROOT / "remotion" / "src" / "videos" / a.video_id / "entry.tsx"
+    if entry.exists() and "words.json" in entry.read_text(encoding="utf-8"):
+        qa_meta["mask"] = [0.615, 0.745]                          # burned-in captions: the rows of src/toon/kit/captions.tsx
     (final / "qa").mkdir(exist_ok=True)
     (final / "qa" / "shots_qa.json").write_text(json.dumps(qa_meta))
     subprocess.run([sys.executable, str(Path(__file__).with_name("short_qa.py")), str(out), str(final / "qa"), str(final / "qa" / "shots_qa.json")], check=True)

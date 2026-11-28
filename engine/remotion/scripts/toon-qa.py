@@ -27,6 +27,12 @@ sc = d / (3 * med + 1.0)
 print(json.dumps([[i + 1, round(float(sc[i]), 2)] for i in range(len(d)) if lim <= sc[i] <= 1.0 and (i + 1) not in planned]))
 """
 
+CAPTION_BAND = [0.615, 0.745]   # the rows the kit's captions can cover (src/toon/kit/captions.tsx)
+def captioned(vid):
+    """does this video's entry.tsx hand the narration's words to the kit (burned-in captions)?"""
+    try: return "words.json" in open(os.path.join(ROOT, "src", "videos", vid, "entry.tsx"), encoding="utf-8").read()
+    except OSError: return False
+
 def main():
     if len(sys.argv) < 2 or sys.argv[1].startswith("-"): print(__doc__); sys.exit(2)
     vid = sys.argv[1]
@@ -42,6 +48,7 @@ def main():
             "planned": [[f, f + 4] for f in ([fl] if isinstance(fl, int) else list(fl or []))]
                        + [[int(f), int(f) + 1] for f in plan.get("planned_pops", []) or []],
             "xfade": [[start[int(k)] - v // 2, start[int(k)] + v // 2] for k, v in plan.get("xfade", {}).items()]}
+    if captioned(vid): meta["mask"] = CAPTION_BAND
     mp = os.path.join(qa, "shots_qa.json")
     json.dump(meta, open(mp, "w"))
     venv = os.path.normpath(os.path.join(ROOT, "..", ".venv", "bin", "python"))  # short_qa.py needs numpy and Pillow

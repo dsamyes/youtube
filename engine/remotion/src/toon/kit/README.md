@@ -81,12 +81,21 @@ export const dofAt = dofTable([{ f: 0, cInf: 12, focus: focusOn(GUS_AT, 1.4) }, 
 `c.shot.place`, `c.cam` (lens position and axes). It calls `put()` for each character and effect helpers.
 
 **`entry.tsx`**: keep it as the template has it, except for `dress` and `places` (section 9), which are added to
-the story object here. It registers ONE composition with the id `Short`:
+the story object here, and the path of `voice/words.json`, which must point at your video. It registers ONE
+composition with the id `Short`:
 
 ```tsx
-const Short = makeShort({ total: T.total, shots: T.shots, xfade: T.xfade, flash: T.flash, cam: camAt, dof: dofAt, place: placeAt, stage });
+import words from "../../../../videos/<id>/voice/words.json";
+const Short = makeShort({ total: T.total, shots: T.shots, xfade: T.xfade, flash: T.flash, cam: camAt, dof: dofAt, place: placeAt, stage, captions: words });
 registerRoot(() => <Composition id="Short" component={Short} durationInFrames={T.total} fps={30} width={1080} height={1920} />);
 ```
+
+**Captions.** With `captions: words` the kit burns the narration into every frame: one to three words at a time
+in big white capitals with a black outline, the spoken word in yellow, centred at 68 % of the height (the band
+from 61 % to 75 %, `CAPTION_BAND`). You never draw them and cannot move them: compose every shot so that faces,
+hands and the telling prop sit above the band. Stills and contact sheets show them as the film will; to look at a
+frame without them, render it with `TOON_PROPS='{"captions": false}'`. The frame checker leaves the band out, so
+a caption change is never reported as a pop.
 
 During a crossfade the incoming shot is drawn from `a - xfade/2`, and the town samples every camera from `a - 8` to
 `b + 8`: `camAt`, `placeAt` and `stage` must work a few frames outside their shot. Both shots are on screen for those

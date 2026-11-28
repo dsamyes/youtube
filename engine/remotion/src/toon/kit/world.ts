@@ -38,6 +38,8 @@ export type Story = {
   dof?: (f: number) => { cInf: number; focus?: (f: number) => V3 };
   /** the cast and the effect cards of one frame: call put() / fx() / the effects helpers on c */
   stage: (c: Ctx) => void;
+  /** the narration's words (engine/videos/<id>/voice/words.json): the kit burns them in as captions */
+  captions?: { w: string; s: number; e: number; line: number }[];
   /** options of the shot's place for this frame (TownParams, ShaftParams, EarthParams, OceanParams, or your own) */
   place?: (id: number, f: number) => object | undefined | void;
   /** the video's own places by name (they win over built-in names) */

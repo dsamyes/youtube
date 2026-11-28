@@ -1,5 +1,37 @@
 {
  "_doc": "Settings of the daily automatic producer (read by .github/workflows/produce.yml).",
  "model": "claude-fable-5-2",
- "publish_hour_utc": 15
+ "publish_hour_utc": 15,
+ "format": {
+  "name": "v2",
+  "since": "2026-11-29",
+  "seconds": [
+   32,
+   42
+  ],
+  "pace": [
+   3.45,
+   3.95
+  ],
+  "words": [
+   110,
+   160
+  ],
+  "lines": [
+   8,
+   12
+  ],
+  "first_line_max_words": 12,
+  "shots": [
+   10,
+   15
+  ],
+  "places": [
+   2,
+   4
+  ],
+  "events_min": 12,
+  "captions": true,
+  "title_not_what_if": true
+ }
 }

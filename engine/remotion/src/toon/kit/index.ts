@@ -29,3 +29,5 @@ export * as paint2 from "./paint2";
 export { twoTone } from "./shade";
 export { NOINK } from "./ink";
 export type { LightName } from "./lights";
+export { CAPTION_BAND, chunksOf } from "./captions";
+export type { Word } from "./captions";

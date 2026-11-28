@@ -22,6 +22,7 @@ import { LensBlur, GrainEffect } from "./lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "./grade";
 import { Kit } from "./build";
 import { layersAt } from "./story";
+import { Captions, chunksOf } from "./captions";
 
 /** MSAA samples of the main render (the template uses 4) */
 const MSAA = 4;
@@ -139,6 +140,7 @@ const FLASH = [1, 0.75, 0.45, 0.2];
 export const makeShort = (story: Story): React.FC => {
   for (const s of story.shots) if (story.shots[s.id - 1] !== s) throw new Error(`shot ids must run 1, 2, 3 ... in order (found id ${s.id} out of place)`);
   const xfade = story.xfade ?? {}, flashes = story.flash ?? [];
+  const chunks = story.captions?.length ? chunksOf(story.captions) : null;
   const Short: React.FC = () => {
     const f = useCurrentFrame();
     const kit = useKit();
@@ -149,6 +151,7 @@ export const makeShort = (story: Story): React.FC => {
       <AbsoluteFill style={{ background: "#0b0d1c" }}>
         {layersAt(story.shots, xfade, f).map((l, i) => <ShotView key={i ? "over" : "base"} id={l.id} kit={kit} alpha={l.alpha} story={story} />)}
         {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
+        {chunks && <Captions chunks={chunks} />}
       </AbsoluteFill>
     );
   };

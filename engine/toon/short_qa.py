@@ -2,7 +2,7 @@
 # motion, black-white-frozen-pop detection (ignoring planned flashes and crossfades), per-shot colour stats and 2 s
 # contact sheets (60 frames each, frame numbers burned in for the reviewer only).
 # Usage: python scripts/short_qa.py <video.mp4> <outdir> [shots.json]
-#   shots.json: [{"id":1,"a":0,"b":130}, ...] plus optional {"flash":[130,134], "xfade":[[1131,1137], ...]}
+#   shots.json: [{"id":1,"a":0,"b":130}, ...] plus optional {"flash":[130,134], "xfade":[[1131,1137], ...], "mask":[0.615,0.745]}
 import json, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw
@@ -42,7 +42,12 @@ mx, mn = f32.max(-1), f32.min(-1)
 sat = np.where(mx > 0.06, (mx - mn) / np.maximum(mx, 1e-6), 0)
 L = luma.reshape(n, -1)
 stats = {"mean": L.mean(1), "std": L.std(1), "p2": np.percentile(L, 2, 1), "p98": np.percentile(L, 98, 1), "sat": sat.reshape(n, -1).mean(1)}
-diff = np.abs(np.diff(F.astype(np.int16), axis=0)).mean(axis=(1, 2, 3))
+# rows covered by burned-in captions ({"mask": [y0, y1]} as fractions of the height) are left out of the differences:
+# a caption changes twice a second, which would hide a frozen picture and read as pops in a quiet shot
+keep = np.ones(H, bool)
+if meta.get("mask"):
+    keep[int(meta["mask"][0] * H):int(np.ceil(meta["mask"][1] * H))] = False
+diff = np.abs(np.diff(F[:, keep].astype(np.int16), axis=0)).mean(axis=(1, 2, 3))
 med = np.array([np.median(diff[max(0, i - 8):i + 9]) for i in range(len(diff))])
 pops = [i + 1 for i in range(len(diff)) if diff[i] > 3 * med[i] + 1.0 and (i + 1) not in planned]
 black = [i for i in range(n) if stats["mean"][i] < 0.04]
