@@ -1,0 +1,19 @@
+{
+ "_doc": "Sound plan of car-door-underwater (format v2), read by engine/toon/audio/build.py (manual: engine/toon/audio/README.md).",
+ "key": "D",
+ "tempo": 128,
+ "seed": 2911,
+ "theme": "hop",
+ "places": {"side": "water", "inside": "room", "ocean": "water"},
+ "sections": [
+  {"from": 0, "mood": "theme", "end": "stop", "_why": "music from frame 0: he shoves the door, the tide, shoulder and feet; stops for 'doesn't move an inch'"},
+  {"from": 319, "mood": "mystery", "_why": "'You see': water is heavy, the level, the arrows"},
+  {"from": 445, "mood": "silence", "_why": "held breath for the number: only the gauge needle and its bell"},
+  {"from": 491, "mood": "mystery", "_why": "the piano, deeper, the car fills"},
+  {"from": 708, "mood": "silence", "_why": "the buzzer: nobody should wait for that"},
+  {"from": 750, "mood": "runup", "_why": "the way out is the window, right away"},
+  {"from": 843, "mood": "finale", "_why": "his wife presses one button; button after 'door'"}
+ ],
+ "dips": [],
+ "sfx": {}
+}

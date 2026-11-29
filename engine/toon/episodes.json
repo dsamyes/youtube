@@ -237,6 +237,24 @@
    "status": "published",
    "youtube_id": "nSyisBoVKSM",
    "publish_at": "2026-11-29T15:00:00Z"
+  },
+  {
+   "id": "car-door-underwater",
+   "date": "2026-11-29",
+   "title": "Why You Can't Open a Car Door Underwater",
+   "topic": "the tide comes in around Gus's parked car and he cannot push the door open: with the water only up to the window sill it leans on a small car's door (40 by 27 inches) with over 500 pounds (526 lb, the weight of a small grand piano), and more than twice that with the water at the roof; the door only gives when the car is full of water too, which nobody should wait for; the way out is the window, right away, while it still works; his wife presses one button and climbs out",
+   "hero": "Gus",
+   "places": [
+    "side",
+    "inside",
+    "ocean"
+   ],
+   "trend": "topic_bank: car-door-underwater (the plane-door short is the channel's best at 9.0k views; the same door-and-pressure physics in a place everybody sits in); today's trend file has no fresh everyday row that is not an advert, a game or already made; google_trends 'beach hazards statement'",
+   "bank_id": "car-door-underwater",
+   "format": "v2",
+   "status": "published",
+   "youtube_id": "Ue0h_UQZCeA",
+   "publish_at": "2026-11-30T15:00:00Z"
   }
  ]
 }

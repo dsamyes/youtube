@@ -1,0 +1,509 @@
+{
+ "_doc": "Picture/sound contract for car-door-underwater (format v2). 30 fps. Frames come from voice/frames.txt. Visual reactions land 0-3 frames before their word.",
+ "fps": 30,
+ "total_frames": 996,
+ "places": {
+  "side": "the driver's door of Gus's small yellow car seen from outside, split at the water line: sky above, the sea up to the window sill, the door and the sandy sea bed under water (cards on an empty stage)",
+  "inside": "the same car cut open and seen from the front: both seats, the driver's door on screen left with the sea outside it (cards on an empty stage)",
+  "ocean": "the kit's open sea by day, the car standing in it"
+ },
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 64,
+   "place": "side",
+   "light": "day",
+   "line": 1,
+   "what": "HOOK, the peak at frame 0. Split-level view of the driver's door of a small yellow car that stands in the sea up to its window sill: above the wavy water line Gus (pyjamas, fishbowl helmet) is in the window with both hands flat on the glass, shoving with all his weight, face pained; the whole car rocks with every shove (f0, f22, f44) and the sea slaps up along the door, splash at f0. Below the water line the door, its handle and bubbles rising. Lens 3.6 m, his head a quarter of the frame, in the upper half."
+  },
+  {
+   "id": 2,
+   "a": 64,
+   "b": 106,
+   "place": "inside",
+   "light": "day",
+   "line": 1,
+   "what": "Cut-away of the car from the front, both seats: Gus on screen left throws both hands against his door on 'pushing' (f79), strain marks, the door does not move; the blue sea stands outside up to the window. His wife beside him reads a magazine, deadpan, and turns a page on 'anyway' (f91)."
+  },
+  {
+   "id": 3,
+   "a": 106,
+   "b": 194,
+   "place": "ocean",
+   "light": "day",
+   "line": 2,
+   "what": "Wide over the open sea: the car side-on, a beach umbrella and a bucket beside it, Gus asleep against the window with a sleep bubble, a gull on the roof ('for a nap', f142). On 'the tide came in' (f164 to f186) the water climbs from the wheels to the window sill, the umbrella goes under to its top, the lens glides closer; Gus wakes with a shock on 'in' (f186)."
+  },
+  {
+   "id": 4,
+   "a": 194,
+   "b": 273,
+   "place": "inside",
+   "light": "day",
+   "line": 3,
+   "what": "Cut-away again, closer on Gus and the door. He rams it with his shoulder on 'shoves' (f197) and once more on 'shoulder' (f215): impact stars, nothing moves. On 'kicks' (f241) he swings round in the seat and stamps both feet against the door (f241, f255); his wife lifts her magazine out of the way."
+  },
+  {
+   "id": 5,
+   "a": 273,
+   "b": 319,
+   "place": "side",
+   "light": "day",
+   "line": 4,
+   "what": "The door from outside, half under water, perfectly still. Gus's face slides slowly down the glass (squeak, f277), worn out. A small fish swims past under water, stops at the door handle and lets out one bubble on 'inch' (f305)."
+  },
+  {
+   "id": 6,
+   "a": 319,
+   "b": 371,
+   "place": "side",
+   "light": "day",
+   "line": 5,
+   "what": "Wider on the car door and roof. On 'water' (f332) a kitchen scale with a big wobbling cube of water pops onto the roof; on 'heavy' (f350) the cube drops onto the scale, the needle slams round and the car dips with a thud. Gus in the window looks up."
+  },
+  {
+   "id": 7,
+   "a": 371,
+   "b": 491,
+   "place": "inside",
+   "light": "day",
+   "line": 5,
+   "what": "Cut-away, framed on the door with the sea outside it. On 'sea up to the window' (f377) a dashed line with a marker pops on the water level at the sill. On 'leans on that door' (f412) three yellow arrows pop in the water, short at the top and long at the bottom, and press on the door (f432): Gus inside leans away. The lens glides closer; on 'over' (f445) a round gauge pops above the water, its needle sweeps up (f453 to f470) and hits five hundred on 'pounds' (f472)."
+  },
+  {
+   "id": 8,
+   "a": 491,
+   "b": 547,
+   "place": "side",
+   "light": "day",
+   "line": 6,
+   "what": "The door from outside. A black grand piano sinks down through the water (f493) and lands on the sea bed on 'piano' (f508), leaning against the door; on 'pushing' (f523) it shoves and the car rocks. Gus in the window stares down at it, jaw dropped."
+  },
+  {
+   "id": 9,
+   "a": 547,
+   "b": 617,
+   "place": "inside",
+   "light": "day",
+   "line": 7,
+   "what": "Cut-away on the door. On 'deeper' (f552 to f580) the sea outside rises from the window sill to over the roof. On 'harder' (f583) the arrows grow longer and there are five of them now, the door creaks (f590), Gus gulps (f600)."
+  },
+  {
+   "id": 10,
+   "a": 617,
+   "b": 708,
+   "place": "inside",
+   "light": "day",
+   "line": 8,
+   "what": "Cut-away, both seats, the sea over the roof. From 'only gives' (f628) water rises inside the car to the roof (f668); Gus holds his breath, bubbles rise, his wife keeps reading. On 'full' (f667) arrows pop on the inside of the door, as long as the ones outside. On 'too' (f686) the door swings open by itself."
+  },
+  {
+   "id": 11,
+   "a": 708,
+   "b": 750,
+   "place": "inside",
+   "light": "day",
+   "line": 8,
+   "what": "Same flooded cut-away. On 'Nobody' (f708) a big red cross slams over the picture with a buzzer; Gus, cheeks full, shakes his head."
+  },
+  {
+   "id": 12,
+   "a": 750,
+   "b": 843,
+   "place": "side",
+   "light": "day",
+   "line": 9,
+   "what": "The car as it really stands, sea at the sill, Gus still shoving the door (f758). On 'window' (f770) a yellow arrow pops beside the window and points at it. On 'right away' (f792) a stopwatch pops in, its hand running. On 'still works' (f826) the window switch glints with a sparkle."
+  },
+  {
+   "id": 13,
+   "a": 843,
+   "b": 936,
+   "place": "inside",
+   "light": "day",
+   "line": 10,
+   "what": "Cut-away, both seats, dry again. His wife lowers her magazine on 'knows' (f855), deadpan. On 'presses' (f884) she puts one finger on the button in her door: her window slides down (f886 to f902). On 'climbs' (f912) she dives out through it, head first, and is gone; a small splash outside (f930). Gus has not looked up from his door."
+  },
+  {
+   "id": 14,
+   "a": 936,
+   "b": 996,
+   "place": "side",
+   "light": "day",
+   "line": 11,
+   "what": "PAYOFF, the framing of the first shot but wider: Gus in the window shoves the door once more on 'pushing' (f955) and the car rocks; above him his wife sits on the roof, dry, reading her magazine, and turns a page on 'door' (f970). Ends on the last word and loops into shot 1."
+  }
+ ],
+ "xfade": {},
+ "events": [
+  {
+   "f": 0,
+   "type": "splash",
+   "id": "slap",
+   "size": "big",
+   "note": "the sea slaps up the door as he shoves"
+  },
+  {
+   "f": 0,
+   "type": "amb_ocean_night",
+   "to": 64,
+   "note": "the sea around the car"
+  },
+  {
+   "f": 8,
+   "type": "oof",
+   "id": "shove0",
+   "kind": "ugh",
+   "note": "Gus shoves the door"
+  },
+  {
+   "f": 22,
+   "type": "thud",
+   "id": "rock1",
+   "note": "second shove, the car rocks"
+  },
+  {
+   "f": 44,
+   "type": "thud",
+   "id": "rock2",
+   "note": "third shove"
+  },
+  {
+   "f": 64,
+   "type": "whoosh",
+   "note": "cut into the car"
+  },
+  {
+   "f": 64,
+   "type": "bubbling",
+   "to": 106,
+   "rate": 7,
+   "note": "inside the car: the sea gurgles outside"
+  },
+  {
+   "f": 79,
+   "type": "oof",
+   "id": "push",
+   "kind": "ugh",
+   "note": "both hands against the door"
+  },
+  {
+   "f": 91,
+   "type": "paper_flick",
+   "id": "flip",
+   "note": "his wife turns a page"
+  },
+  {
+   "f": 106,
+   "type": "amb_ocean_night",
+   "to": 194,
+   "note": "open sea"
+  },
+  {
+   "f": 126,
+   "type": "bird_tweet",
+   "id": "gull",
+   "note": "the gull on the roof"
+  },
+  {
+   "f": 164,
+   "type": "slide_whistle_up",
+   "to": 186,
+   "id": "tide",
+   "note": "the tide climbs the car"
+  },
+  {
+   "f": 186,
+   "type": "oof",
+   "id": "wake",
+   "kind": "oh",
+   "note": "he wakes up"
+  },
+  {
+   "f": 194,
+   "type": "bubbling",
+   "to": 273,
+   "rate": 7,
+   "note": "inside the car"
+  },
+  {
+   "f": 197,
+   "type": "thud",
+   "id": "shove1",
+   "note": "shoulder into the door"
+  },
+  {
+   "f": 215,
+   "type": "thud",
+   "id": "shove2",
+   "note": "shoulder again"
+  },
+  {
+   "f": 241,
+   "type": "bonk",
+   "id": "kick1",
+   "note": "both feet against the door"
+  },
+  {
+   "f": 255,
+   "type": "bonk",
+   "id": "kick2",
+   "note": "both feet again"
+  },
+  {
+   "f": 273,
+   "type": "amb_ocean_night",
+   "to": 371,
+   "note": "the sea, the door from outside"
+  },
+  {
+   "f": 277,
+   "type": "squeak",
+   "id": "slide",
+   "note": "his face slides down the glass"
+  },
+  {
+   "f": 305,
+   "type": "pop",
+   "id": "blub",
+   "note": "the fish lets out one bubble"
+  },
+  {
+   "f": 332,
+   "type": "pop",
+   "id": "scale",
+   "note": "scale and water cube pop onto the roof"
+  },
+  {
+   "f": 350,
+   "type": "thud",
+   "id": "heavy",
+   "note": "the water drops onto the scale, the car dips"
+  },
+  {
+   "f": 371,
+   "type": "whoosh",
+   "note": "cut into the car"
+  },
+  {
+   "f": 371,
+   "type": "bubbling",
+   "to": 491,
+   "rate": 7,
+   "note": "inside the car"
+  },
+  {
+   "f": 377,
+   "type": "ting",
+   "id": "level",
+   "note": "the water level at the sill"
+  },
+  {
+   "f": 412,
+   "type": "arrow_pop",
+   "id": "arrows",
+   "note": "arrows in the water"
+  },
+  {
+   "f": 432,
+   "type": "thud",
+   "id": "press",
+   "note": "they press on the door"
+  },
+  {
+   "f": 445,
+   "type": "pop",
+   "id": "gauge",
+   "note": "the gauge"
+  },
+  {
+   "f": 453,
+   "type": "slide_whistle_up",
+   "to": 470,
+   "id": "needle",
+   "note": "the needle sweeps up"
+  },
+  {
+   "f": 472,
+   "type": "timer_ding",
+   "id": "max",
+   "note": "five hundred pounds"
+  },
+  {
+   "f": 491,
+   "type": "amb_ocean_night",
+   "to": 547,
+   "note": "the sea"
+  },
+  {
+   "f": 493,
+   "type": "slide_whistle_down",
+   "to": 508,
+   "id": "sink",
+   "note": "the piano sinks"
+  },
+  {
+   "f": 508,
+   "type": "metal_clang",
+   "id": "piano",
+   "pitch": 110,
+   "note": "the piano lands, strings jangle"
+  },
+  {
+   "f": 523,
+   "type": "thud",
+   "id": "pushback",
+   "note": "it shoves the car"
+  },
+  {
+   "f": 547,
+   "type": "bubbling",
+   "to": 750,
+   "rate": 12,
+   "note": "inside the car, deeper"
+  },
+  {
+   "f": 552,
+   "type": "power_up",
+   "id": "rise",
+   "note": "the sea rises over the roof"
+  },
+  {
+   "f": 583,
+   "type": "impact_kick",
+   "id": "harder",
+   "note": "the arrows grow"
+  },
+  {
+   "f": 590,
+   "type": "door_creak",
+   "to": 612,
+   "id": "creak",
+   "note": "the door groans"
+  },
+  {
+   "f": 600,
+   "type": "gulp",
+   "id": "gulp",
+   "note": "Gus gulps"
+  },
+  {
+   "f": 628,
+   "type": "splash",
+   "id": "fill",
+   "note": "water comes in"
+  },
+  {
+   "f": 667,
+   "type": "arrow_pop",
+   "id": "equal",
+   "note": "arrows inside: the same push on both sides"
+  },
+  {
+   "f": 686,
+   "type": "door_creak",
+   "to": 702,
+   "id": "open",
+   "note": "the door swings open"
+  },
+  {
+   "f": 708,
+   "type": "buzzer",
+   "id": "no",
+   "note": "red cross: nobody should wait for that"
+  },
+  {
+   "f": 750,
+   "type": "amb_ocean_night",
+   "to": 843,
+   "note": "the sea"
+  },
+  {
+   "f": 758,
+   "type": "thud",
+   "id": "again",
+   "note": "he shoves the door"
+  },
+  {
+   "f": 770,
+   "type": "arrow_pop",
+   "id": "win",
+   "note": "arrow at the window"
+  },
+  {
+   "f": 792,
+   "type": "pop",
+   "id": "watch",
+   "note": "the stopwatch"
+  },
+  {
+   "f": 796,
+   "type": "timer_ticks",
+   "to": 838,
+   "note": "right away"
+  },
+  {
+   "f": 826,
+   "type": "twinkle",
+   "id": "works",
+   "note": "the window switch still works"
+  },
+  {
+   "f": 843,
+   "type": "bubbling",
+   "to": 936,
+   "rate": 7,
+   "note": "inside the car"
+  },
+  {
+   "f": 855,
+   "type": "paper_flick",
+   "id": "mag",
+   "note": "she lowers her magazine"
+  },
+  {
+   "f": 884,
+   "type": "click",
+   "id": "button",
+   "note": "one button"
+  },
+  {
+   "f": 886,
+   "type": "decel_whoosh",
+   "to": 902,
+   "id": "glass",
+   "note": "her window slides down"
+  },
+  {
+   "f": 912,
+   "type": "whoosh",
+   "id": "climb",
+   "note": "she dives out"
+  },
+  {
+   "f": 930,
+   "type": "splash",
+   "id": "plop",
+   "note": "outside"
+  },
+  {
+   "f": 936,
+   "type": "amb_ocean_night",
+   "to": 996,
+   "note": "the sea"
+  },
+  {
+   "f": 955,
+   "type": "thud",
+   "id": "still",
+   "note": "Gus shoves the door again"
+  },
+  {
+   "f": 970,
+   "type": "paper_flick",
+   "id": "page",
+   "note": "she turns a page on the roof"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Why You Can't Open a Car Door Underwater",
+  "description": "The tide came in around Gus's parked car, and he has been pushing the door ever since. His wife knows something he doesn't.\n\nThe numbers:\n• Water presses harder the deeper it is. On a small car's door (40 in wide, 27 in from the bottom edge to the window sill) with the water just up to the sill and the car still dry inside, the total push is weight density x width x height² / 2 = 62.4 x 3.33 x 2.25² / 2 = about 526 pounds (540 in sea water): the weight of a small grand piano.\n• With the water a foot and a half higher, at the roof, it is about 1,230 pounds.\n• Pushing at the handle side, on the far end from the hinges, takes about half of that: still far more than a seated person can manage.\n• When the car is full, the water pushes the same from both sides and the door opens easily. Nobody should wait for that: vehicle-escape researchers teach seatbelt off, window open, out, straight away, while the car still floats and the electric windows still work (usually the first 30 to 60 seconds).\nAssumptions: still water, a door of that size, the cabin not yet flooded.\n\nSources:\n• APEX Calculus, section \"Fluid Forces\", example: the fluid force on a car door (526.5 lb)\n• University of Illinois, Ask the Van: \"Water Pressure on a Door\" (F = ρ g H² W / 2)\n• JEMS: \"A tried and true approach to escaping from sinking vehicles\" (the submersion tests of Dr. Gordon Giesbrecht, University of Manitoba)\n• Steinway & Sons, model S grand piano: 540 lb\n\nEvery number is computed in code and checked. Animation, narration and music are made with software and AI tools.\n\n#whatif #car #science",
+  "tags": [
+    "car door underwater",
+    "why you can't open a car door underwater",
+    "car in water",
+    "sinking car escape",
+    "how to escape a sinking car",
+    "water pressure",
+    "car door water pressure",
+    "what if your car was underwater",
+    "what if",
+    "science explained",
+    "physics",
+    "animation",
+    "animated story",
+    "the if engine"
+  ],
+  "categoryId": "28",
+  "containsSyntheticMedia": false,
+  "playlist": "Shorts: 60-Second Ifs"
+}

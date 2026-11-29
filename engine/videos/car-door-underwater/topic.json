@@ -1,0 +1,29 @@
+{
+ "id": "car-door-underwater",
+ "question": "If my car ends up in water, why can't I just open the door?",
+ "answer_in_one_line": "Because the water outside leans on the door: with the water only up to the window sill it pushes with over five hundred pounds, the weight of a small grand piano, and more the deeper it gets; the door only gives once the car is full of water too, which nobody should wait for, so the way out is the window, right away.",
+ "trend_basis": [
+  {
+   "source": "topic_bank",
+   "evidence": "car-door-underwater: our own numbers: the plane-door short reached 9.0k views and the elevator one 2.1k while eleven other topics sat at 1.0-1.6k; the same door-and-pressure physics as the plane door, in a place everybody sits in. Tell it as cartoon trouble with a way out, never as an accident."
+  },
+  {
+   "source": "own_channel",
+   "evidence": "Today's trend file, own_channel: 'What If You Tried to Open a Plane Door Mid-Flight?' has 8,974 views against 912 to 2,073 for the twelve other cartoon shorts: the door that will not open is the one theme that has pulled on this channel."
+  },
+  {
+   "source": "youtube_shorts",
+   "evidence": "No fresh everyday row today: the top of the list is adverts ('Comment ... if you want one'), GTA 6 and film what-ifs; the two real 'what if you' rows ('What If You Dug a 60-Foot Pool in Your Backyard?', 3.61M views/day; 'What if you were stuck in a bedrock hole?', 1.49M) are a topic already made and a game. So the topic comes from the bank."
+  },
+  {
+   "source": "google_trends",
+   "evidence": "'beach hazards statement' (high surf advisory) is a trending search today: the story is set on a beach where the tide comes in around a parked car."
+  }
+ ],
+ "why_this_one": "A place everybody sits in, the viewer's own safety at stake, a plain statement title, and one number that carries it: five hundred pounds, a grand piano leaning on the door. The answer first makes it worse (deeper is harder) and then lets him breathe out (the window). It is the channel's best-performing theme (a door held shut by pressure) in a new place, and not the cluster of either of the last two episodes.",
+ "rejected": [
+  "the week's top rows of the trend file: adverts, GTA 6, film and superhero what-ifs, never made on this channel",
+  "the pool and digging rows: made on 2026-11-28 (pool-100-feet-deep)",
+  "'What HAPPENS if You Drink TOO MUCH Water?' (giant channel): what happens inside the body when you drink something is medical ground, never made"
+ ]
+}

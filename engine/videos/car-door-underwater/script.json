@@ -1,0 +1,18 @@
+{
+  "id": "car-door-underwater",
+  "title": "Why You Can't Open a Car Door Underwater",
+  "voice": {"provider": "kokoro", "voice": "am_michael", "speed": 1.2, "gap_s": 0.12},
+  "lines": [
+    "You can't open a car door underwater. Gus is pushing anyway.",
+    "He parked on the beach for a nap, and the tide came in.",
+    "He shoves with his shoulder. He kicks with both feet.",
+    "The door doesn't move an inch.",
+    "You see, water is heavy. With the sea up to the window, it leans on that door with over five hundred pounds.",
+    "That's a grand piano, pushing back.",
+    "And the deeper the water, the harder it leans.",
+    "The door only gives when the car is full of water too. Nobody should wait for that.",
+    "The way out is the window, right away, while it still works.",
+    "His wife knows. She presses one button, and climbs out.",
+    "Gus is still pushing the door."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "model": "hydrostatic push on the submerged part of a door = weight density x width x height^2 / 2",
+  "door": {
+    "width_in": 40,
+    "height_below_window_in": 27
+  },
+  "push_water_at_sill_lb": 526.5,
+  "push_water_at_sill_sea_water_lb": 540.0,
+  "push_water_at_sill_newton": 2342.0,
+  "push_needed_at_the_handle_edge_lb": 263.0,
+  "push_water_one_foot_up_lb": 104.0,
+  "push_water_two_feet_up_lb": 416.0,
+  "push_water_at_roof_18in_over_sill_lb": 1228.0,
+  "times_harder_at_the_roof": 2.33,
+  "net_push_when_the_car_is_full_lb": 0.0,
+  "small_grand_piano_lb": 540,
+  "pianos": 0.97,
+  "reads_as": "over five hundred pounds: a small grand piano; more than twice that with the sea at the roof",
+  "checks": {
+    "strips_lb": 526.5,
+    "apex_textbook_lb": 526.5,
+    "no_water_lb": 0.0
+  },
+  "sources": {
+    "apex": "APEX Calculus, 'Fluid Forces', example: fluid force on a car door (526.5 lb) https://sites.und.edu/timothy.prescott/apex/web/apex.Ch6.S5.html",
+    "illinois": "University of Illinois, Ask the Van, 'Water Pressure on a Door' (F = rho g H^2 W / 2) https://van.physics.illinois.edu/ask/listing/2241",
+    "escape": "JEMS, 'A tried and true approach to escaping from sinking vehicles' (the vehicle-submersion tests of G. Giesbrecht, University of Manitoba) https://www.jems.com/patient-care/a-tried-and-true-approach-to-escaping-from-sinking-vehicles-and-the-guy-behind-the-testing/",
+    "piano": "Steinway & Sons, model S specification: net weight 540 lb (252 kg)"
+  }
+}

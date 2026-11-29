@@ -1,0 +1,23 @@
+# word@frame at 30 fps (frame = start of the word); written by toon/voice.py, do not edit
+line  1  frames 0..104
+   You@0 can't@2 open@10 a@19 car@20 door@29 underwater.@39 Gus@66 is@75 pushing@79 anyway.@91
+line  2  frames 108..192
+   He@108 parked@110 on@120 the@123 beach@126 for@135 a@141 nap,@142 and@160 the@164 tide@166 came@177 in.@186
+line  3  frames 196..271
+   He@196 shoves@197 with@209 his@212 shoulder.@215 He@238 kicks@241 with@249 both@253 feet.@262
+line  4  frames 275..317
+   The@275 door@277 doesn't@287 move@295 an@303 inch.@305
+line  5  frames 321..489
+   You@321 see,@323 water@332 is@347 heavy.@350 With@373 the@377 sea@379 up@387 to@390 the@393 window,@395 it@410 leans@415 on@426 that@429 door@434 with@443 over@447 five@453 hundred@465 pounds.@472
+line  6  frames 493..545
+   That's@493 a@498 grand@499 piano,@510 pushing@523 back.@536
+line  7  frames 549..615
+   And@549 the@552 deeper@554 the@563 water,@565 the@583 harder@586 it@597 leans.@600
+line  8  frames 619..748
+   The@619 door@620 only@630 gives@637 when@651 the@654 car@655 is@667 full@670 of@678 water@681 too.@688 Nobody@710 should@722 wait@728 for@736 that.@741
+line  9  frames 752..841
+   The@752 way@754 out@760 is@767 the@770 window,@773 right@794 away,@799 while@811 it@818 still@820 works.@828
+line 10  frames 845..934
+   His@845 wife@848 knows.@857 She@880 presses@885 one@896 button,@903 and@912 climbs@915 out.@928
+line 11  frames 938..981
+   Gus@938 is@946 still@949 pushing@957 the@968 door.@970

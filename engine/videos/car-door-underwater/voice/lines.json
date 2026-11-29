@@ -1,0 +1,96 @@
+{
+ "voice": "kokoro-v1.0:am_michael@1.2",
+ "duration_s": 32.714,
+ "words": 122,
+ "wps": 3.73,
+ "lines": [
+  {
+   "line": 1,
+   "text": "You can't open a car door underwater. Gus is pushing anyway.",
+   "s": 0.0,
+   "e": 3.484,
+   "words": 11,
+   "wps": 3.16
+  },
+  {
+   "line": 2,
+   "text": "He parked on the beach for a nap, and the tide came in.",
+   "s": 3.604,
+   "e": 6.398,
+   "words": 13,
+   "wps": 4.65
+  },
+  {
+   "line": 3,
+   "text": "He shoves with his shoulder. He kicks with both feet.",
+   "s": 6.518,
+   "e": 9.052,
+   "words": 10,
+   "wps": 3.95
+  },
+  {
+   "line": 4,
+   "text": "The door doesn't move an inch.",
+   "s": 9.172,
+   "e": 10.596,
+   "words": 6,
+   "wps": 4.21
+  },
+  {
+   "line": 5,
+   "text": "You see, water is heavy. With the sea up to the window, it leans on that door with over five hundred pounds.",
+   "s": 10.716,
+   "e": 16.31,
+   "words": 22,
+   "wps": 3.93
+  },
+  {
+   "line": 6,
+   "text": "That's a grand piano, pushing back.",
+   "s": 16.43,
+   "e": 18.184,
+   "words": 6,
+   "wps": 3.42
+  },
+  {
+   "line": 7,
+   "text": "And the deeper the water, the harder it leans.",
+   "s": 18.304,
+   "e": 20.498,
+   "words": 9,
+   "wps": 4.1
+  },
+  {
+   "line": 8,
+   "text": "The door only gives when the car is full of water too. Nobody should wait for that.",
+   "s": 20.618,
+   "e": 24.942,
+   "words": 17,
+   "wps": 3.93
+  },
+  {
+   "line": 9,
+   "text": "The way out is the window, right away, while it still works.",
+   "s": 25.062,
+   "e": 28.036,
+   "words": 12,
+   "wps": 4.03
+  },
+  {
+   "line": 10,
+   "text": "His wife knows. She presses one button, and climbs out.",
+   "s": 28.156,
+   "e": 31.15,
+   "words": 10,
+   "wps": 3.34
+  },
+  {
+   "line": 11,
+   "text": "Gus is still pushing the door.",
+   "s": 31.27,
+   "e": 32.714,
+   "words": 6,
+   "wps": 4.16
+  }
+ ]
+}
