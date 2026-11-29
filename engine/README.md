@@ -3,15 +3,17 @@
 "Run the impossible. Do the math." A faceless channel of science "what if" videos. Every number is
 computed in code and cited in the description.
 
-**Current method (since 2026-11-14): one cartoon short a day.** A 55 to 68 second vertical story with flat
+**Current method (since 2026-11-14): one cartoon short a day.** Since 2026-11-29 in format v2: 32 to 42 seconds,
+the danger on screen at frame 0, the narration burned in as captions, a statement title (the numbers are in
+`toon/config.json`; the first thirteen shorts ran 66 seconds). A vertical story with flat
 cartoon characters in a painted 3D world, made with the `cartoon-3d-short` skill
 (`.claude/skills/cartoon-3d-short/`, vendored from mromidev/claude-animated-shorts, MIT). The recurring hero
 is Gus. The first short, `hole-through-earth` (youtube.com/shorts/HuUEsa9i4R4), is the reference for every
 file format below.
 
 - **Topic:** `toon/trends.py` collects what is trending (the week's most viewed shorts, YouTube's popular
-  chart, trending searches, Wikipedia, science desks, this channel's own numbers). The producer picks a
-  "What if you ...?" that rides one of those, and `toon/episodes.json` keeps it from repeating itself.
+  chart, trending searches, Wikipedia, science desks, this channel's own numbers). The producer picks one fear or
+  curiosity of the viewer's own that rides one of those, and `toon/episodes.json` keeps it from repeating itself.
 - **Voice:** Kokoro (free, local), `toon/voice.py`, word times by forced alignment (PocketSphinx).
 - **Picture:** three.js inside Remotion. Shared code in `remotion/src/toon/kit/` (cast, places, camera,
   effects, look; manual in its README), three files per video in `remotion/src/videos/<id>/`.

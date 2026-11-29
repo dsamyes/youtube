@@ -3,7 +3,7 @@
 Push a JSON file here to request a specific short (this starts the `produce` workflow at once):
 
 ```json
-{ "topic": "What if a plane door opened mid-flight?", "notes": "optional angle / constraints" }
+{ "topic": "Why quicksand can't swallow you", "notes": "optional angle / constraints" }
 ```
 
 Without a request, the daily run picks its own topic from that day's trend data

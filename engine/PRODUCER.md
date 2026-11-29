@@ -188,8 +188,10 @@ This file is the contract between picture and sound. Same schema as the example:
 - Use 2 to 4 places. Reuse kit places wherever the story allows; a new place costs you time.
 - The kit burns the narration into the picture as captions (one to three big words at a time) between 61 % and
   75 % of the frame height, in every shot. Compose for it: faces, hands and the prop that carries the joke sit
-  above that band, in the upper 60 % of the frame; legs, floor and table tops can lie under it. You still place
-  no text or labels yourself (signs with symbols and numbers on instruments are fine).
+  above that band, in the upper 60 % of the frame; legs, floor and table tops can lie under it. The bottom fifth
+  of the frame is covered by the Shorts title and buttons, so nothing that matters goes there either: let the
+  ground, the water or the floor fill it. You still place no text or labels yourself (signs with symbols and
+  numbers on instruments are fine).
 - Editing rules from the skill: cameras glide and ease, hard cuts only on a big jump in place or time, a 6 to 8
   frame crossfade (`xfade`) when the place changes softly. At this length a shot lasts two to four seconds; one
   idea per shot.
@@ -247,6 +249,11 @@ Write `videos/<id>/audio/score.json` (the music plan) and finish the `events` li
 
 until every check passes (`--list` prints the event types, `--check` validates without building). Use only
 event types that exist; the README says what to do when none fits.
+
+At this length the music starts with the picture: the first section of the score begins at frame 0 with a mood
+that has sound (not `silence`), and the first sound effect lands inside the first ten frames, on the action of
+shot 1. A silent first second reads as a dead video in the feed. Keep one stretch of `silence` or a held note
+for the turn, just before the number is said, so that the number lands.
 
 ## 8. Title, description, tags: `videos/<id>/metadata.json`
 
