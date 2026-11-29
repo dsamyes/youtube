@@ -1,0 +1,34 @@
+SPIKE assets (scratch, feasibility test of rigged 3D characters in the cartoon-short kit). Downloaded 2026-11-28.
+All three are CC0 1.0 (public domain dedication): free for commercial use, no attribution required.
+
+1. RobotExpressive.glb  (463,988 bytes, sha256 047f5e5f...aaf6f319)
+   Source:  https://raw.githubusercontent.com/mrdoob/three.js/r187/examples/models/gltf/RobotExpressive/RobotExpressive.glb
+   Licence: https://raw.githubusercontent.com/mrdoob/three.js/r187/examples/models/gltf/RobotExpressive/README.md
+   Text seen there:
+     "Model by Tomás Laulhé (https://www.patreon.com/quaternius). Before using this model on a project, consider
+      supporting the creator's Patreon. CC0 1.0.
+      Modifications by Don McCurdy (https://donmccurdy.com/):
+      - Added three facial expression morph targets
+      - Converted with FBX2GLTF
+      - Removed duplicate materials and reduced material metalness"
+   Content: 14 clips (Dance Death Idle Jump No Punch Running Sitting Standing ThumbsUp Walking WalkJump Wave Yes),
+            3 face morph targets (Angry, Surprised, Sad), 3 flat-colour materials, no textures.
+
+2. Rogue.glb  (3,616,284 bytes, sha256 e825437c...998fbb7d)  = Characters/gltf/Rogue.glb
+   mug_full.gltf + mug_full.bin + barbarian_texture.png   = Assets/gltf/mug_full.gltf (+ the two files it references)
+   Source:  https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0  (commit 672074b73ba276876a19e8816ecdc5241817ab47)
+            raw files under https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/
+   Licence: LICENSE.txt in that repository (root and addons/kaykit_character_pack_adventures/). Text seen there:
+     "KayKit : Adventurers Character Pack (1.0)
+      Created/distributed by Kay Lousberg (www.kaylousberg.com)
+      Creation date: 13/03/2023 09:00
+      License: (Creative Commons Zero, CC0)
+      http://creativecommons.org/publicdomain/zero/1.0/
+      This content is free to use in personal, educational and commercial projects.
+      Support me by using a brand resource provided in this pack or by crediting Kay Lousberg, www.kaylousberg.com
+      (this is not mandatory)"
+   README.md of the repository: "Free for personal and commercial use, no attribution required. (CC0 Licensed)" and
+     "Licensed under CC0 1.0 Universal, see LICENSE.txt for more information."
+   Content: skinned humanoid (41 joints, one 1024 px gradient atlas), 76 clips (Idle, Walking_A/B/C, Running_A/B,
+            Cheer, Interact, PickUp, Use_Item, Throw, Jump_*, Sit_Chair_*, Sit_Floor_*, Lie_*, Hit_A/B, Death_A/B,
+            Dodge_*, Block*, melee / ranged / spell clips ...), hand slots "handslot.l" / "handslot.r", no morph targets.

@@ -1,0 +1,11 @@
+{
+  "_doc": "SPIKE (scratch): rigged CC0 glTF characters in the kit garden. Picture only, no sound. Shot 1: the flat Gus card next to a rigged humanoid (KayKit Rogue) that walks in, idles and cheers. Shot 2: closer, with depth of field: RobotExpressive waves / thumbs-up with face morphs, the Rogue holds a mug.",
+  "fps": 30,
+  "total_frames": 150,
+  "shots": [
+    { "id": 1, "a": 0, "b": 90, "place": "garden", "light": "day", "what": "two-shot: Gus card (left), rigged Rogue walks in from the right, idles, cheers" },
+    { "id": 2, "a": 90, "b": 150, "place": "garden", "light": "day", "what": "medium two-shot with depth of field: robot waves then thumbs-up (face morphs), Rogue uses the mug" }
+  ],
+  "xfade": {},
+  "events": []
+}
