@@ -1,0 +1,18 @@
+{
+ "_doc": "Sound plan of quicksand (format v2), read by engine/toon/audio/build.py (manual: engine/toon/audio/README.md).",
+ "key": "G",
+ "tempo": 126,
+ "seed": 2811,
+ "theme": "tiptoe",
+ "places": {"beach": "water", "under": "room", "board": "outdoor"},
+ "sections": [
+  {"from": 0, "mood": "silence", "_why": "the hook: the gurgling pit, the sea and the splat only"},
+  {"from": 88, "mood": "theme", "end": "stop", "_why": "he is sure he is going under; his wife pulls; stops for 'He doesn't budge'"},
+  {"from": 252, "mood": "mystery", "_why": "'You see': the explanation, the scale, the cork, the packed sand, the car"},
+  {"from": 681, "mood": "lullaby", "_why": "he stops pulling and wiggles slowly; water seeps back in"},
+  {"from": 841, "mood": "runup", "_why": "he leans back and floats up"},
+  {"from": 914, "mood": "finale", "_why": "free; button after 'slippers'"}
+ ],
+ "dips": [],
+ "sfx": {}
+}

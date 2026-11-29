@@ -1,0 +1,23 @@
+# word@frame at 30 fps (frame = start of the word); written by toon/voice.py, do not edit
+line  1  frames 0..85
+   Quicksand@0 can't@11 swallow@18 you.@30 Gus@45 is@54 stuck@57 in@67 it@69 anyway.@72
+line  2  frames 89..154
+   He's@89 waist@92 deep,@102 and@119 sure@123 he's@131 going@135 under.@144
+line  3  frames 158..249
+   His@158 wife@162 grabs@170 his@181 arms@186 and@198 pulls.@202 He@224 doesn't@228 budge.@235
+line  4  frames 253..396
+   You@253 see,@255 quicksand@262 is@279 sand@282 soaked@293 with@304 water.@308 Cup@331 for@338 cup,@343 it@359 weighs@362 twice@369 what@380 you@385 do.@389
+line  5  frames 400..479
+   So@400 you@403 float@407 in@416 it@418 like@420 a@425 cork,@426 and@445 stop@450 at@460 the@463 waist.@465
+line  6  frames 483..591
+   The@483 trap@485 is@494 down@498 below.@507 The@531 sand@533 has@543 packed@547 tight@557 around@566 his@574 legs.@578
+line  7  frames 595..678
+   To@595 yank@597 one@607 foot@613 out@620 fast,@625 she'd@643 have@649 to@654 lift@657 a@664 car.@665
+line  8  frames 682..762
+   So@682 Gus@685 stops@691 pulling,@701 and@714 wiggles@722 his@731 legs,@735 slowly.@747
+line  9  frames 766..838
+   Water@766 seeps@773 back@781 in,@790 and@803 the@807 sand@809 lets@819 go.@827
+line 10  frames 842..911
+   He@842 leans@844 back,@852 and@864 floats@867 up@879 like@883 a@888 pool@890 toy.@899
+line 11  frames 915..1012
+   So@915 quicksand@919 can't@935 swallow@943 Gus.@954 It@974 only@978 kept@986 his@994 slippers.@998

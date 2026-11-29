@@ -1,0 +1,478 @@
+{
+ "_doc": "Picture/sound contract for quicksand (format v2). 30 fps. Frames come from voice/frames.txt. Visual reactions land 0-3 frames before their word.",
+ "fps": 30,
+ "total_frames": 1028,
+ "places": {
+  "beach": "a wide yellow beach by day, blue sea behind; a patch of darker wet quicksand at the origin with a warning sign beside it",
+  "under": "the same pit as a cutaway seen from the side: sky and beach above the ground line, firm sand in brown layers left and right, the bowl of pale wet quicksand between, grains and water as cards",
+  "board": "the open firm sand of the same beach, away from the pit: the stage for the balance scale and for the wife with the car"
+ },
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 45,
+   "place": "beach",
+   "light": "day",
+   "line": 1,
+   "what": "HOOK, the peak at frame 0. Gus (pyjamas, fishbowl helmet) is already in the quicksand pit on a beach and drops from thigh deep to waist deep in the first 10 frames, arms flailing over his head, face in shock, blobs of wet sand flying out (splat at f0). Low lens 3 m in front of him, a little rolled; his head is a fifth of the frame, in the upper half. A warning sign (a diamond with a sinking figure) leans behind him, the sea beyond."
+  },
+  {
+   "id": 2,
+   "a": 45,
+   "b": 88,
+   "place": "beach",
+   "light": "day",
+   "line": 1,
+   "what": "Close-up of Gus in the pit. He plants both hands on the sand and heaves himself up on 'stuck' (f56): he rises a hand's width, face pained, and is sucked straight back down by f70. The wet sand around his waist wobbles."
+  },
+  {
+   "id": 3,
+   "a": 88,
+   "b": 157,
+   "place": "beach",
+   "light": "day",
+   "line": 2,
+   "what": "Medium shot, Gus at frame left. He looks down at the sand at his waist on 'waist deep' (f92), then up, nervous. On 'sure' (f121) a thought bubble pops beside his head: only a hand and a few bubbles left above the sand. He gulps on 'under' (f142)."
+  },
+  {
+   "id": 4,
+   "a": 157,
+   "b": 252,
+   "place": "beach",
+   "light": "day",
+   "line": 3,
+   "what": "Two-shot. His wife (green dress, apron, bun) stands on the firm sand at the edge of the pit, bends over and takes both his hands on 'grabs' (f168). On 'pulls' (f200) she leans back with all her weight, he stretches upward, strain marks over the pit. On 'He doesn't' (f222) her grip slips, he snaps back down with a wobble, and she stands with her hands on her hips, deadpan."
+  },
+  {
+   "id": 5,
+   "a": 252,
+   "b": 330,
+   "place": "under",
+   "light": "day",
+   "line": 4,
+   "what": "Cutaway of the ground seen from the side: firm brown sand left and right, the pit of pale wet quicksand between, Gus standing in it up to the waist, legs visible through the sand. On 'sand' (f280) a round magnifier pops in at the upper right: big sand grains; on 'water' (f306) blue water fills the gaps between the grains, a drop falls."
+  },
+  {
+   "id": 6,
+   "a": 330,
+   "b": 399,
+   "place": "board",
+   "light": "day",
+   "line": 4,
+   "what": "On the beach, a balance scale: on 'Cup' (f331) a cup of quicksand pops onto the left pan, on 'cup' (f341) the same cup with a tiny Gus sitting in it onto the right pan. On 'twice' (f367) the beam tips: the sand cup goes down with a thud, tiny Gus goes up, surprised."
+  },
+  {
+   "id": 7,
+   "a": 399,
+   "b": 482,
+   "place": "under",
+   "light": "day",
+   "line": 5,
+   "what": "Cutaway again. Gus has been pushed in to the chest and bobs back up to the waist like a float (f405 to f420), then rocks gently. On 'cork' (f424) a glass of water with a cork bobbing in it pops in at the upper right. On 'waist' (f463) a dashed line with two small arrows marks the level at his waist."
+  },
+  {
+   "id": 8,
+   "a": 482,
+   "b": 594,
+   "place": "under",
+   "light": "day",
+   "line": 6,
+   "what": "Same cutaway; on 'down below' (f496 to f520) the lens glides down under the surface to his legs. On 'packed' (f545) the loose grains crowd in and lock tight around both legs, the water is squeezed out upward, small arrows press inward; on 'tight' (f556) the legs give one squeezed shudder."
+  },
+  {
+   "id": 9,
+   "a": 594,
+   "b": 642,
+   "place": "under",
+   "light": "day",
+   "line": 7,
+   "what": "Closer on his legs under the sand. On 'yank' (f595) a red arrow pops beside his right leg pointing up and the leg jerks upward a finger's width, the packed grains stretching after it; on 'fast' (f623) it is sucked back down with a thud and the arrow drops."
+  },
+  {
+   "id": 10,
+   "a": 642,
+   "b": 681,
+   "place": "board",
+   "light": "day",
+   "line": 7,
+   "what": "On the beach: his wife, deadpan, holds a small blue car over her head with both arms. The car drops into her hands on 'lift' (f655), her knees dip under it, the horn beeps on 'car' (f663), a sweat drop flies from her brow."
+  },
+  {
+   "id": 11,
+   "a": 681,
+   "b": 765,
+   "place": "beach",
+   "light": "day",
+   "line": 8,
+   "what": "Medium shot of Gus in the pit. On 'stops' (f689) he lifts both palms: stop. He breathes out, face calm. From 'wiggles' (f722) he sways his hips slowly from side to side, hands out for balance, rings spreading on the wet sand around his waist."
+  },
+  {
+   "id": 12,
+   "a": 765,
+   "b": 841,
+   "place": "under",
+   "light": "day",
+   "line": 9,
+   "what": "Cutaway on his legs, wiggling slowly left and right. From 'Water' (f766) blue drops run down from the surface along both legs (drips at f771, f781, f790) and the gaps around the legs turn blue. On 'lets go' (f805 to f827) the packed grains drift apart; his feet come free with a pop on 'go' (f825)."
+  },
+  {
+   "id": 13,
+   "a": 841,
+   "b": 914,
+   "place": "beach",
+   "light": "day",
+   "line": 10,
+   "what": "Wide-ish shot of the pit. On 'leans back' (f842 to f864) Gus tips over onto his back; on 'floats up' (f865 to f885) his body and legs rise to the surface until he lies flat on the quicksand, hands behind his head, smiling, bobbing. A squeak on 'toy' (f897)."
+  },
+  {
+   "id": 14,
+   "a": 914,
+   "b": 973,
+   "place": "beach",
+   "light": "day",
+   "line": 11,
+   "what": "Two-shot from the thighs up on the firm sand: Gus, free, sandy and proud, gives a thumbs-up on 'can't' (f933) with a sparkle; his wife beside him looks him over, deadpan. On 'Gus' (f954) he glances down at his feet and his smile turns uneasy."
+  },
+  {
+   "id": 15,
+   "a": 973,
+   "b": 1028,
+   "place": "under",
+   "light": "day",
+   "line": 11,
+   "what": "PAYOFF. The cutaway of the pit without Gus: deep in the tightly packed grains sit his two red slippers, alone. One bubble rises from them and pops on 'slippers' (f996). Slow push in; ends on the last word."
+  }
+ ],
+ "xfade": {},
+ "events": [
+  {
+   "f": 0,
+   "type": "splat",
+   "id": "sink",
+   "note": "Gus drops into the quicksand to the waist"
+  },
+  {
+   "f": 0,
+   "to": 157,
+   "type": "amb_ocean_night",
+   "note": "the beach: slow sea"
+  },
+  {
+   "f": 0,
+   "to": 88,
+   "type": "bubbling",
+   "rate": 9,
+   "note": "the quicksand gurgles (hook bed)"
+  },
+  {
+   "f": 16,
+   "type": "oof",
+   "id": "yell",
+   "kind": "oh",
+   "note": "he flails"
+  },
+  {
+   "f": 45,
+   "type": "whoosh",
+   "note": "cut to the close-up"
+  },
+  {
+   "f": 56,
+   "type": "oof",
+   "id": "heave",
+   "kind": "ugh",
+   "note": "he heaves himself up"
+  },
+  {
+   "f": 70,
+   "type": "thud",
+   "id": "suck",
+   "note": "sucked back down"
+  },
+  {
+   "f": 92,
+   "type": "drip",
+   "id": "lookdown",
+   "note": "he looks down at his waist"
+  },
+  {
+   "f": 121,
+   "type": "pop",
+   "id": "think",
+   "note": "thought bubble"
+  },
+  {
+   "f": 142,
+   "type": "gulp",
+   "id": "gulp",
+   "note": "he gulps"
+  },
+  {
+   "f": 157,
+   "to": 252,
+   "type": "amb_garden",
+   "note": "open air on the beach, wife arrives"
+  },
+  {
+   "f": 168,
+   "type": "push_whoosh",
+   "id": "grab",
+   "note": "she takes his hands"
+  },
+  {
+   "f": 200,
+   "type": "oof",
+   "id": "pull",
+   "kind": "ugh",
+   "note": "she pulls with all her weight"
+  },
+  {
+   "f": 206,
+   "type": "squeak",
+   "id": "stretch",
+   "note": "he stretches"
+  },
+  {
+   "f": 222,
+   "type": "boing",
+   "id": "slip",
+   "note": "her grip slips, he snaps back"
+  },
+  {
+   "f": 236,
+   "type": "thud",
+   "id": "hips",
+   "note": "hands on her hips; he has not moved"
+  },
+  {
+   "f": 252,
+   "type": "whoosh",
+   "note": "into the cutaway"
+  },
+  {
+   "f": 280,
+   "type": "pop",
+   "id": "lens",
+   "note": "magnifier: sand grains"
+  },
+  {
+   "f": 306,
+   "type": "drip",
+   "id": "wet",
+   "note": "water fills the gaps"
+  },
+  {
+   "f": 331,
+   "type": "pop",
+   "id": "cup1",
+   "note": "cup of quicksand on the scale"
+  },
+  {
+   "f": 341,
+   "type": "pop",
+   "id": "cup2",
+   "note": "cup with tiny Gus on the scale"
+  },
+  {
+   "f": 367,
+   "type": "thud",
+   "id": "tip",
+   "note": "the sand cup goes down: twice the weight"
+  },
+  {
+   "f": 399,
+   "type": "whoosh",
+   "note": "back to the cutaway"
+  },
+  {
+   "f": 405,
+   "to": 420,
+   "type": "slide_whistle_up",
+   "id": "bob",
+   "note": "he bobs up to the waist"
+  },
+  {
+   "f": 424,
+   "type": "cork_pop",
+   "id": "cork",
+   "note": "the cork in the glass"
+  },
+  {
+   "f": 463,
+   "type": "ting",
+   "id": "waist",
+   "note": "the level at his waist"
+  },
+  {
+   "f": 496,
+   "to": 520,
+   "type": "slide_whistle_down",
+   "id": "down",
+   "note": "the lens goes down to his legs"
+  },
+  {
+   "f": 545,
+   "type": "thud",
+   "id": "pack",
+   "note": "the grains lock tight"
+  },
+  {
+   "f": 556,
+   "type": "squeak",
+   "id": "tight",
+   "note": "squeezed"
+  },
+  {
+   "f": 595,
+   "type": "oof",
+   "id": "yank",
+   "kind": "ugh",
+   "note": "he yanks one foot"
+  },
+  {
+   "f": 597,
+   "type": "arrow_pop",
+   "id": "arrow",
+   "note": "red arrow up"
+  },
+  {
+   "f": 623,
+   "type": "thud",
+   "id": "back",
+   "note": "sucked back down"
+  },
+  {
+   "f": 642,
+   "type": "whoosh",
+   "note": "cut to the car"
+  },
+  {
+   "f": 655,
+   "type": "oof",
+   "id": "lift",
+   "note": "the car lands in her hands"
+  },
+  {
+   "f": 663,
+   "type": "car_horn",
+   "id": "honk",
+   "note": "the car"
+  },
+  {
+   "f": 681,
+   "to": 765,
+   "type": "amb_ocean_night",
+   "note": "the beach"
+  },
+  {
+   "f": 689,
+   "type": "ting",
+   "id": "stop",
+   "note": "palms up: stop"
+  },
+  {
+   "f": 722,
+   "type": "squeak",
+   "id": "wig1",
+   "note": "wiggle"
+  },
+  {
+   "f": 737,
+   "type": "squeak",
+   "id": "wig2",
+   "note": "wiggle"
+  },
+  {
+   "f": 752,
+   "type": "drip",
+   "id": "wig3",
+   "note": "slowly"
+  },
+  {
+   "f": 765,
+   "to": 841,
+   "type": "bubbling",
+   "rate": 16,
+   "note": "water seeping in under the sand"
+  },
+  {
+   "f": 771,
+   "type": "drip",
+   "id": "seep1",
+   "note": "water runs down"
+  },
+  {
+   "f": 781,
+   "type": "drip",
+   "id": "seep2",
+   "note": "water runs down"
+  },
+  {
+   "f": 790,
+   "type": "drip",
+   "id": "seep3",
+   "note": "water runs down"
+  },
+  {
+   "f": 805,
+   "type": "power_down",
+   "id": "loose",
+   "note": "the packed sand loosens"
+  },
+  {
+   "f": 825,
+   "type": "cork_pop",
+   "id": "free",
+   "note": "his feet come free"
+  },
+  {
+   "f": 841,
+   "to": 973,
+   "type": "amb_ocean_night",
+   "note": "the beach"
+  },
+  {
+   "f": 842,
+   "type": "whoosh",
+   "id": "lean",
+   "note": "he leans back"
+  },
+  {
+   "f": 865,
+   "to": 885,
+   "type": "slide_whistle_up",
+   "id": "float",
+   "note": "he floats up"
+  },
+  {
+   "f": 897,
+   "type": "squeak",
+   "id": "toy",
+   "note": "pool toy"
+  },
+  {
+   "f": 933,
+   "type": "ding",
+   "id": "thumb",
+   "note": "thumbs-up"
+  },
+  {
+   "f": 954,
+   "type": "question_blip",
+   "id": "feet",
+   "note": "he looks at his feet"
+  },
+  {
+   "f": 973,
+   "type": "whoosh",
+   "note": "down into the sand"
+  },
+  {
+   "f": 996,
+   "type": "pop",
+   "id": "blup",
+   "note": "one bubble from the slippers"
+  }
+ ]
+}

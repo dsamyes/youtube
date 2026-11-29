@@ -1,0 +1,96 @@
+{
+ "voice": "kokoro-v1.0:am_michael@1.2",
+ "duration_s": 33.754,
+ "words": 121,
+ "wps": 3.58,
+ "lines": [
+  {
+   "line": 1,
+   "text": "Quicksand can't swallow you. Gus is stuck in it anyway.",
+   "s": 0.0,
+   "e": 2.834,
+   "words": 10,
+   "wps": 3.53
+  },
+  {
+   "line": 2,
+   "text": "He's waist deep, and sure he's going under.",
+   "s": 2.954,
+   "e": 5.148,
+   "words": 8,
+   "wps": 3.65
+  },
+  {
+   "line": 3,
+   "text": "His wife grabs his arms and pulls. He doesn't budge.",
+   "s": 5.268,
+   "e": 8.312,
+   "words": 10,
+   "wps": 3.29
+  },
+  {
+   "line": 4,
+   "text": "You see, quicksand is sand soaked with water. Cup for cup, it weighs twice what you do.",
+   "s": 8.432,
+   "e": 13.206,
+   "words": 17,
+   "wps": 3.56
+  },
+  {
+   "line": 5,
+   "text": "So you float in it like a cork, and stop at the waist.",
+   "s": 13.326,
+   "e": 15.98,
+   "words": 13,
+   "wps": 4.9
+  },
+  {
+   "line": 6,
+   "text": "The trap is down below. The sand has packed tight around his legs.",
+   "s": 16.1,
+   "e": 19.724,
+   "words": 13,
+   "wps": 3.59
+  },
+  {
+   "line": 7,
+   "text": "To yank one foot out fast, she'd have to lift a car.",
+   "s": 19.844,
+   "e": 22.598,
+   "words": 12,
+   "wps": 4.36
+  },
+  {
+   "line": 8,
+   "text": "So Gus stops pulling, and wiggles his legs, slowly.",
+   "s": 22.718,
+   "e": 25.402,
+   "words": 9,
+   "wps": 3.35
+  },
+  {
+   "line": 9,
+   "text": "Water seeps back in, and the sand lets go.",
+   "s": 25.522,
+   "e": 27.946,
+   "words": 9,
+   "wps": 3.71
+  },
+  {
+   "line": 10,
+   "text": "He leans back, and floats up like a pool toy.",
+   "s": 28.066,
+   "e": 30.38,
+   "words": 10,
+   "wps": 4.32
+  },
+  {
+   "line": 11,
+   "text": "So quicksand can't swallow Gus. It only kept his slippers.",
+   "s": 30.5,
+   "e": 33.754,
+   "words": 10,
+   "wps": 3.07
+  }
+ ]
+}

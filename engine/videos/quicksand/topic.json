@@ -1,0 +1,14 @@
+{
+ "id": "quicksand",
+ "question": "Can quicksand really swallow you whole, like in the movies?",
+ "answer_in_one_line": "No: quicksand is twice as dense as you are, so you float in it and stop at about the waist; the real problem is that the sand packs tight around your legs, and yanking one foot out fast takes the force that lifts a car.",
+ "trend_basis": [
+  {"source": "owner", "evidence": "Topic queued by the owner (engine/queue/v2-quicksand.json) as the first short in format v2."},
+  {"source": "youtube_shorts", "evidence": "Closest rows of today's trend file: 'What if you were stuck in a bedrock hole?' (34.2k-subscriber channel, 1.60M views/day) and 'What If You Dug a 60-Foot Pool in Your Backyard?' (113k subscribers, 4.05M views/day): being stuck in the ground is this week's winning kind of question, for small channels too."}
+ ],
+ "why_this_one": "A fear everybody has carried since childhood films, a plain statement title, the viewer's own body at stake, and an answer that first lets him breathe out (you float) and then makes it worse in a way he did not expect (the car). One number carries it: twice.",
+ "rejected": [
+  "the week's other top rows: adverts ('Comment ... if you want one'), GTA 6 and film what-ifs, never made on this channel",
+  "the pool and digging rows themselves: made on 2026-11-28 (pool-100-feet-deep)"
+ ]
+}

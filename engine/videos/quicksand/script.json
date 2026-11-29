@@ -1,0 +1,18 @@
+{
+  "id": "quicksand",
+  "title": "Why Quicksand Can't Swallow You",
+  "voice": {"provider": "kokoro", "voice": "am_michael", "speed": 1.2, "gap_s": 0.12},
+  "lines": [
+    "Quicksand can't swallow you. Gus is stuck in it anyway.",
+    "He's waist deep, and sure he's going under.",
+    "His wife grabs his arms and pulls. He doesn't budge.",
+    "You see, quicksand is sand soaked with water. Cup for cup, it weighs twice what you do.",
+    "So you float in it like a cork, and stop at the waist.",
+    "The trap is down below. The sand has packed tight around his legs.",
+    "To yank one foot out fast, she'd have to lift a car.",
+    "So Gus stops pulling, and wiggles his legs, slowly.",
+    "Water seeps back in, and the sand lets go.",
+    "He leans back, and floats up like a pool toy.",
+    "So quicksand can't swallow Gus. It only kept his slippers."
+  ]
+}

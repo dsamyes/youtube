@@ -220,6 +220,23 @@
    "status": "published",
    "youtube_id": "zgAsH0JCZ4k",
    "publish_at": "2026-11-28T15:00:00Z"
+  },
+  {
+   "id": "quicksand",
+   "date": "2026-11-28",
+   "title": "Why Quicksand Can't Swallow You",
+   "topic": "Gus is stuck to the waist in beach quicksand and his wife cannot pull him out: quicksand (sand soaked with water, about 2 g/ml) is twice as dense as a person, so he floats in it like a cork and stops at the waist; the trap is that the sand packs tight around his legs, and yanking one foot out fast takes the force that lifts a car (Khaldoun et al., Nature 2005); slow wiggling lets water seep back in, the sand lets go, he leans back and floats up; the quicksand keeps his slippers",
+   "hero": "Gus",
+   "places": [
+    "beach",
+    "under",
+    "board"
+   ],
+   "trend": "owner's queue (first format-v2 short); closest trend row youtube_shorts 'What if you were stuck in a bedrock hole?' (34.2k-subscriber channel, 1.60M views/day): stuck-in-the-ground questions win this week",
+   "format": "v2",
+   "status": "published",
+   "youtube_id": "nSyisBoVKSM",
+   "publish_at": "2026-11-29T15:00:00Z"
   }
  ]
 }

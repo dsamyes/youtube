@@ -1,0 +1,41 @@
+{
+  "model": "Archimedes: share below the surface = density of the body / density of the liquid",
+  "quicksand_density_g_ml": {
+    "cited": 2.0,
+    "loose_grains_41pct": 1.69,
+    "packed_grains_60pct": 2.0
+  },
+  "times_denser_than_a_person": {
+    "cited": 2.0,
+    "range": [
+      1.6,
+      2.03
+    ]
+  },
+  "share_of_body_below_surface": {
+    "cited_density": 0.5,
+    "range": [
+      0.49,
+      0.63
+    ],
+    "reads_as": "about half of you: the waist, a little deeper in loose sand"
+  },
+  "foot_force": {
+    "newtons": 10000.0,
+    "speed_cm_s": 1,
+    "pounds_force": 2248.0,
+    "weight_of_kg": 1019.0,
+    "reads_as": "the weight of a small car (about a metric ton)"
+  },
+  "checks": {
+    "iceberg_share_under_water": 0.895,
+    "person_in_fresh_water_share_under": 0.985,
+    "packed_mixture_vs_cited": 1.001,
+    "car_mass_kg": 1019.0
+  },
+  "sources": {
+    "khaldoun": "A. Khaldoun, E. Eiser, G. H. Wegdam, D. Bonn, 'Liquefaction of quicksand under stress', Nature 437, 635 (2005), doi:10.1038/437635a",
+    "nature_news": "https://www.nature.com/news/2005/050926/full/news050926-9.html",
+    "natgeo": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/"
+  }
+}
