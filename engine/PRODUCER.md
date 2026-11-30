@@ -58,6 +58,12 @@ every candidate:
 - Has the viewer sat in this place or asked himself this question (a plane seat, an elevator, a car, a kitchen)?
 - Is something of HIS at stake: his body, his safety, his money, his day? "It could happen to me" travels;
   "imagine the universe did X" does not.
+- Can the danger be recognized in ONE picture, with the sound off and before a word is read? A car with the sea
+  up to its windows, a plane door with clouds behind it, an elevator shaft: yes. A man standing in beach sand:
+  no, however good the story is. Measured on this channel (YouTube Studio, "stayed to watch"): the plane door
+  kept 71.5 % of the people it was shown to and reached 9,000 views; the quicksand short opened on the hero's
+  shocked face in what looked like ordinary sand, kept 53.7 % and stopped at 1,400. Those who stayed watched
+  the same share of both films. The first picture is where this channel wins or loses.
 - Can the title be a plain statement a ten-year-old understands, with concrete nouns and no technical word?
 - Does the theme win for a small channel (under 100,000 subscribers) or for several channels, not only for a giant?
 - Is the answer a surprise that one number carries?
@@ -184,6 +190,11 @@ This file is the contract between picture and sound. Same schema as the example:
   handle with both feet on the wall, not walking toward the door). No establishing shot, no empty place, nobody
   entering, no slow push-in on a calm face. Something large moves within the first ten frames. If the true peak
   comes later in the story, open on it anyway and let line 2 step back.
+  **The danger itself must be in the picture, and readable without sound or captions**: the thing people fear
+  (the water around the car, the door and the sky behind it, the drop under the elevator) takes at least half of
+  the frame, in strong contrast, with the hero inside it. A shocked face tells the viewer that something is
+  wrong; it does not tell him what, and he swipes before he finds out. Test frame 0 as a still with the caption
+  switched off (`TOON_PROPS='{"captions": false}'`): would a stranger name the danger in one second?
   The last shot holds the payoff gag and ends on the last word.
 - Use 2 to 4 places. Reuse kit places wherever the story allows; a new place costs you time.
 - The kit burns the narration into the picture as captions (one to three big words at a time) between 61 % and
