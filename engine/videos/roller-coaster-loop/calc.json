@@ -1,0 +1,31 @@
+{
+  "inputs": {
+    "g_m_s2": 9.80665,
+    "radius_at_the_top_m": 8.0,
+    "radius_at_the_top_ft": 26.2,
+    "speed_at_the_top_m_s": 12.0,
+    "bucket_radius_m": 1.0
+  },
+  "min_speed_at_the_top_m_s": 8.86,
+  "min_speed_at_the_top_mph": 19.8,
+  "speed_at_the_top_mph": 26.8,
+  "seat_push_at_the_top_in_body_weights": 0.84,
+  "seat_push_on_a_180_lb_man_lb": 150,
+  "turning_acceleration_at_the_top_g": 1.84,
+  "bucket_min_speed_m_s": 3.13,
+  "bucket_min_speed_mph": 7.0,
+  "bucket_slowest_turn_s": 2.01,
+  "checks": {
+    "v_min_from_a_drop_of_r_over_2_m_s": 8.86,
+    "v_min_by_bisection_m_s": 8.86,
+    "seat_push_at_v_min": -0.0,
+    "published_seat_push_g": 0.8
+  },
+  "sources": {
+    "loop": "A.-M. Pendrill, 'Rollercoaster loop shapes', Physics Education 40 (2005) 517 https://physics.gu.se/LISEBERG/eng/loop_pe.html",
+    "min_speed": "University of Sydney, School of Physics, mechanics problem 'Bucket' (the push on the water must not be negative: v^2 >= r g) https://www.physics.usyd.edu.au/~helenj/Mechanics/Problems/L6-bucket.pdf",
+    "bucket": "UC Irvine, Physics lecture demonstrations 1D50.41 'Swinging a Cup of Water' (about 3 m/s for a 1 m circle) https://physics.uci.edu/~demos/entries/1D50.41.html",
+    "textbook_example": "The Physics Factbook, 'Acceleration of a roller coaster' (Serway: 12.0 m/s at the top of a loop of radius 8.00 m; 0.8 g at the top) https://hypertextbook.com/facts/2006/SaintedymWills.shtml",
+    "shape": "Wikipedia, 'Vertical loop' (teardrop loops since 1976) https://en.wikipedia.org/wiki/Vertical_loop"
+  }
+}

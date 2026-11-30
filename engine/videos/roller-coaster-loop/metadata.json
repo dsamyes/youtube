@@ -1,0 +1,23 @@
+{
+  "title": "Why You Can't Fall Out of a Roller Coaster Loop",
+  "description": "Gus is upside down at the top of a roller coaster loop, screaming, while his wife sips her soda and not a drop spills. Here is why nothing falls, and why his seat is doing the work.\n\nThe numbers:\n• At the top of a loop the track bends the train downward. As long as the train is faster than the square root of g x r (r = the radius of the curve at the top), the seat still pushes on the rider, even upside down.\n• For a loop whose top curves with a radius of 8 m (26 ft): sqrt(9.81 x 8) = 8.9 m/s, about 20 mph.\n• At 12 m/s (27 mph) over that top, the seat pushes with 0.84 of the rider's weight: 150 lb on a 180-lb man. A couch pushes with all 180.\n• A bucket of water swung at arm's length (1 m) needs about 3 m/s at the top: one turn every two seconds, or quicker.\nAssumptions: the radius and speed of the standard textbook loop; every real coaster has its own, and real loops are teardrops, tight at the top. The harness stays on: it is what holds you if a train ever slows or stops.\n\nSources:\n• A.-M. Pendrill, \"Rollercoaster loop shapes\", Physics Education 40 (2005)\n• Serway, Faughn & Moses, College Physics: the roller coaster loop example (12.0 m/s, radius 8.00 m, 0.8 g at the top), as listed in The Physics Factbook\n• University of Sydney, School of Physics: mechanics problem \"Bucket\"\n• UC Irvine Physics lecture demonstrations: \"Swinging a Cup of Water\"\n\nEvery number is computed in code and checked. Animation, narration and music are made with software and AI tools.\n\n#whatif #rollercoaster #science",
+  "tags": [
+    "roller coaster loop",
+    "why you don't fall out of a roller coaster",
+    "roller coaster upside down",
+    "roller coaster physics",
+    "loop the loop",
+    "centripetal force",
+    "bucket of water trick",
+    "what if you fell out of a roller coaster",
+    "what if",
+    "science explained",
+    "physics",
+    "animation",
+    "animated story",
+    "the if engine"
+  ],
+  "categoryId": "28",
+  "containsSyntheticMedia": false,
+  "playlist": "Shorts: 60-Second Ifs"
+}

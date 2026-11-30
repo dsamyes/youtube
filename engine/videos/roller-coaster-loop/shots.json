@@ -1,0 +1,426 @@
+{
+ "_doc": "Picture/sound contract for roller-coaster-loop (format v2). 30 fps. Frames come from voice/frames.txt. Visual reactions land 0-3 frames before their word.",
+ "fps": 30,
+ "total_frames": 1046,
+ "places": {
+  "ride": "the very top of the coaster loop seen from the side, close: the rail overhead, the car hanging under it upside down, the horizon and the fairground far below (cards on an empty stage under the kit's sky)",
+  "loop": "the whole teardrop loop from the side, standing over the fairground, with the little train on it (cards on the same empty stage)",
+  "aside": "a painted backdrop for the two comparisons: the green hill the bicycle rolls down, and Gus's living room with his couch (cards on the empty stage)",
+  "garden": "the kit's garden by day, plain lawn"
+ },
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 66,
+   "place": "ride",
+   "light": "day",
+   "line": 1,
+   "what": "HOOK, the peak at frame 0. Side view of the very top of a roller coaster loop: the red rail arcs across the top of the frame and the car hangs UNDER it, upside down, with Gus (pyjamas, fishbowl helmet) and his wife head-down in their seats, heads in the middle of the frame. Under them nothing but air: the horizon and a tiny fairground (Ferris wheel, tents) far below fill the lower half. At f0 the car sweeps in from screen right along the rail (0.6 m in the first 12 frames, whoosh) and then crawls over the top; Gus flails both arms and yelps (f8), jaw dropped; his wife sits calm with a cup of soda. Clouds drift past at eye level. Lens 5 m, slight dutch tilt."
+  },
+  {
+   "id": 2,
+   "a": 66,
+   "b": 105,
+   "place": "ride",
+   "light": "day",
+   "line": 1,
+   "what": "Close on Gus alone, upside down under the rail: on 'screams' (f73) his mouth flies wide open, both hands clamp onto the yellow shoulder harness and he shakes; scream marks burst beside his head. Sky and the far ground behind him."
+  },
+  {
+   "id": 3,
+   "a": 105,
+   "b": 180,
+   "place": "loop",
+   "light": "day",
+   "line": 2,
+   "what": "Wide, side view of the whole teardrop loop standing over the fairground, taller than the Ferris wheel beside it. The little train (three cars, tiny Gus in his fishbowl in the first) is at the very top, upside down, crawling over it; on 'upside' (f111) a yellow arrow pops beside the train and points at it. On 'high' (f135) the lens glides down the loop's height to show the drop to the tents below and back up."
+  },
+  {
+   "id": 4,
+   "a": 180,
+   "b": 255,
+   "place": "ride",
+   "light": "day",
+   "line": 2,
+   "what": "Close on his wife, upside down in her seat, deadpan: on 'sips' (f195) she draws on the straw of an open cup of orange soda held in front of her (gulp). From f212 the lens glides onto the cup: it is upside down with the rest of her, and the soda sits calmly against the cup's bottom, which is now on top. On 'spills' (f236) the cup glints: not a drop leaves it."
+  },
+  {
+   "id": 5,
+   "a": 255,
+   "b": 309,
+   "place": "ride",
+   "light": "day",
+   "line": 3,
+   "what": "Two-shot under the rail, both upside down. On 'Nothing' (f257) Gus stops screaming and peeks down past his own head at the empty air (question blip): nothing is falling. On 'Not even' (f281) he lets go of the harness with one hand and pats his own chest, puzzled; on 'Gus' (f293) a glint on him. His wife keeps sipping."
+  },
+  {
+   "id": 6,
+   "a": 309,
+   "b": 421,
+   "place": "loop",
+   "light": "day",
+   "line": 4,
+   "what": "The whole loop from the side again, as a diagram. The train climbs the right-hand side. On 'fly' (f343) a white ghost of the train leaves the track and shoots straight on along a dashed line, up and out of the frame (zip): where it would go without the track. On 'track bends' (f386 to f395) the lens glides in on the upper half and three yellow arrows pop on the inside of the rail, pushing the real train round the curve toward the middle of the loop."
+  },
+  {
+   "id": 7,
+   "a": 421,
+   "b": 493,
+   "place": "ride",
+   "light": "day",
+   "line": 4,
+   "what": "Close on Gus upside down under the rail, harness on. On 'seat' (f428) a fat yellow arrow pops between the car and his body, pointing down the screen from the seat into him; on 'shoving' (f445) it shoves and he is squashed a little, face pained (thud). On 'top' (f482) the arrow pulses once more and he blinks, surprised to be held."
+  },
+  {
+   "id": 8,
+   "a": 493,
+   "b": 570,
+   "place": "loop",
+   "light": "day",
+   "line": 5,
+   "what": "The top half of the loop, the train creeping over the very top. On 'it' (f515) a round speedometer pops beside the top of the loop; from 'takes' (f527) its needle climbs and stops on the 20 mark exactly on 'twenty' (f538, bell). The music holds its breath for the number."
+  },
+  {
+   "id": 9,
+   "a": 570,
+   "b": 621,
+   "place": "aside",
+   "light": "day",
+   "line": 6,
+   "what": "A green hill under a blue sky: the neighbor (stout, bald, Hawaiian shirt) freewheels down the slope on a red bicycle from the top left to the bottom right, grinning, feet off the pedals; his bell rings on 'bike' (f579), the wheels spin and tick, speed lines trail behind him. The same speedometer sits in the upper corner with its needle on 20."
+  },
+  {
+   "id": 10,
+   "a": 621,
+   "b": 670,
+   "place": "loop",
+   "light": "day",
+   "line": 7,
+   "what": "The top half of the loop again with the speedometer. On 'going' (f633) the train whips over the top at full speed (big whoosh) and on 'faster' (f642) the needle jumps past the 20 mark to 27 and quivers."
+  },
+  {
+   "id": 11,
+   "a": 670,
+   "b": 755,
+   "place": "ride",
+   "light": "day",
+   "line": 7,
+   "what": "Two-shot under the rail, both upside down. On 'seat' (f707) the yellow arrow pops from the seat into Gus; on 'pushes' (f716) it presses him (thud) and he looks up the screen at his own seat, amazed. His wife nods, sipping."
+  },
+  {
+   "id": 12,
+   "a": 755,
+   "b": 792,
+   "place": "aside",
+   "light": "day",
+   "line": 7,
+   "what": "His living room: Gus the right way up on his orange couch, a lamp and a picture behind him. On 'couch' (f765) he drops into the cushions with a bounce (boing) and the same yellow arrow, a little longer, pops under him and pushes up from the couch. He smiles, relieved."
+  },
+  {
+   "id": 13,
+   "a": 792,
+   "b": 840,
+   "place": "ride",
+   "light": "day",
+   "line": 8,
+   "what": "Close on Gus upside down: on 'harness' (f795) the yellow shoulder harness glints (twinkle); he gives it a tug with both hands on 'backup' (f826, click), it holds, and he lets out a breath."
+  },
+  {
+   "id": 14,
+   "a": 840,
+   "b": 973,
+   "place": "garden",
+   "light": "day",
+   "line": 9,
+   "what": "His garden by day. His wife stands on the lawn holding a bucket of water at her side; Gus beside her watches. On 'Swing' (f879) she whirls the bucket in a full upright circle over her head, a turn every 20 frames (whoosh at the top of each: f879, f899, f919, f939): the bucket is drawn cut open, and the blue water stays pressed against its bottom all the way round. Gus's eyes follow it. On 'dry' (f959) she stops with the bucket down, not a drop on her, and a glint."
+  },
+  {
+   "id": 15,
+   "a": 973,
+   "b": 1046,
+   "place": "garden",
+   "light": "day",
+   "line": 10,
+   "what": "PAYOFF. Gus has the bucket. On 'tries' (f993) he heaves it up at arm's length, slower and slower (slide whistle running out of breath); on 'Too' (f1012) it hangs upside down right over his head, stopped. On 'slow' (f1018) the water drops out in one lump onto his fishbowl helmet (splash). He stands there dripping, deadpan; his wife has not moved. Ends on the last word."
+  }
+ ],
+ "xfade": {},
+ "events": [
+  {
+   "f": 0,
+   "type": "whoosh_big",
+   "id": "sweep",
+   "note": "the car sweeps over the top of the loop"
+  },
+  {
+   "f": 0,
+   "type": "amb_wind",
+   "to": 570,
+   "strength": 0.45,
+   "note": "the air at the top of the loop"
+  },
+  {
+   "f": 16,
+   "type": "oof",
+   "id": "yelp",
+   "kind": "oh",
+   "note": "Gus yelps, upside down"
+  },
+  {
+   "f": 73,
+   "type": "crowd_gasp",
+   "id": "scream",
+   "note": "Gus screams"
+  },
+  {
+   "f": 105,
+   "type": "whoosh",
+   "note": "cut to the whole loop"
+  },
+  {
+   "f": 111,
+   "type": "arrow_pop",
+   "id": "mark",
+   "note": "arrow at the train on top of the loop"
+  },
+  {
+   "f": 135,
+   "type": "decel_whoosh",
+   "id": "drop",
+   "to": 160,
+   "note": "the lens runs down the height of the loop"
+  },
+  {
+   "f": 180,
+   "type": "whoosh",
+   "note": "cut to his wife"
+  },
+  {
+   "f": 195,
+   "type": "gulp",
+   "id": "sip",
+   "note": "she sips her soda"
+  },
+  {
+   "f": 236,
+   "type": "twinkle",
+   "id": "nodrop",
+   "note": "the upside-down cup: not a drop"
+  },
+  {
+   "f": 257,
+   "type": "question_blip",
+   "id": "peek",
+   "note": "Gus peeks down: nothing falls"
+  },
+  {
+   "f": 281,
+   "type": "pop",
+   "id": "pat",
+   "note": "he pats his own chest"
+  },
+  {
+   "f": 293,
+   "type": "ting",
+   "id": "gus",
+   "note": "not even Gus"
+  },
+  {
+   "f": 309,
+   "type": "whoosh",
+   "note": "cut to the diagram"
+  },
+  {
+   "f": 343,
+   "type": "zip",
+   "id": "fly",
+   "note": "the ghost train flies straight on"
+  },
+  {
+   "f": 395,
+   "type": "arrow_pop",
+   "id": "bend",
+   "note": "arrows: the track bends it round"
+  },
+  {
+   "f": 421,
+   "type": "whoosh",
+   "note": "cut close on Gus"
+  },
+  {
+   "f": 428,
+   "type": "pop",
+   "id": "seat",
+   "note": "the arrow from the seat"
+  },
+  {
+   "f": 445,
+   "type": "thud",
+   "id": "shove",
+   "note": "the seat shoves him"
+  },
+  {
+   "f": 482,
+   "type": "ting",
+   "id": "top",
+   "note": "even at the top"
+  },
+  {
+   "f": 515,
+   "type": "pop",
+   "id": "gauge",
+   "note": "the speedometer pops in"
+  },
+  {
+   "f": 527,
+   "type": "slide_whistle_up",
+   "id": "needle",
+   "to": 538,
+   "note": "the needle climbs"
+  },
+  {
+   "f": 538,
+   "type": "timer_ding",
+   "id": "twenty",
+   "note": "twenty miles an hour"
+  },
+  {
+   "f": 572,
+   "type": "whoosh",
+   "note": "cut to the hill"
+  },
+  {
+   "f": 579,
+   "type": "ding",
+   "id": "bell",
+   "note": "the bicycle bell"
+  },
+  {
+   "f": 590,
+   "type": "timer_ticks",
+   "to": 618,
+   "note": "the freewheel ticks down the hill"
+  },
+  {
+   "f": 621,
+   "type": "amb_wind",
+   "to": 755,
+   "strength": 0.45,
+   "note": "the top of the loop"
+  },
+  {
+   "f": 633,
+   "type": "whoosh_big",
+   "id": "fast",
+   "note": "the train whips over the top"
+  },
+  {
+   "f": 642,
+   "type": "flip_blip",
+   "id": "faster",
+   "note": "the needle jumps past twenty"
+  },
+  {
+   "f": 670,
+   "type": "whoosh",
+   "note": "cut to the two of them"
+  },
+  {
+   "f": 707,
+   "type": "pop",
+   "id": "seat2",
+   "note": "the arrow from the seat"
+  },
+  {
+   "f": 716,
+   "type": "thud",
+   "id": "push",
+   "note": "the seat pushes him"
+  },
+  {
+   "f": 757,
+   "type": "whoosh",
+   "note": "cut to the living room"
+  },
+  {
+   "f": 765,
+   "type": "boing",
+   "id": "sofa",
+   "note": "he drops into the couch"
+  },
+  {
+   "f": 792,
+   "type": "amb_wind",
+   "to": 840,
+   "strength": 0.45,
+   "note": "the top of the loop"
+  },
+  {
+   "f": 795,
+   "type": "twinkle",
+   "id": "bar",
+   "note": "the harness glints"
+  },
+  {
+   "f": 826,
+   "type": "click",
+   "id": "latch",
+   "note": "he tugs the harness, it holds"
+  },
+  {
+   "f": 840,
+   "type": "amb_garden",
+   "to": 1046,
+   "note": "the garden"
+  },
+  {
+   "f": 879,
+   "type": "whoosh",
+   "id": "sw1",
+   "note": "the bucket goes over her head"
+  },
+  {
+   "f": 899,
+   "type": "whoosh",
+   "id": "sw2",
+   "note": "second turn"
+  },
+  {
+   "f": 919,
+   "type": "whoosh",
+   "id": "sw3",
+   "note": "third turn"
+  },
+  {
+   "f": 939,
+   "type": "whoosh",
+   "id": "sw4",
+   "note": "fourth turn"
+  },
+  {
+   "f": 959,
+   "type": "twinkle",
+   "id": "dry",
+   "note": "she is dry"
+  },
+  {
+   "f": 993,
+   "type": "slide_whistle_up_slowing",
+   "id": "try",
+   "to": 1012,
+   "note": "Gus heaves the bucket up, slower and slower"
+  },
+  {
+   "f": 1018,
+   "type": "splash",
+   "id": "soak",
+   "note": "the water lands on Gus"
+  }
+ ],
+ "planned_pops": [
+  1018,
+  1019,
+  1020
+ ]
+}

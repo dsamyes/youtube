@@ -1,0 +1,18 @@
+{
+ "_doc": "Sound plan of roller-coaster-loop (format v2), read by engine/toon/audio/build.py (manual: engine/toon/audio/README.md).",
+ "key": "G",
+ "tempo": 132,
+ "seed": 3011,
+ "theme": "hop",
+ "places": {"ride": "outdoor", "loop": "outdoor", "aside": "outdoor", "garden": "outdoor"},
+ "sections": [
+  {"from": 0, "mood": "theme", "end": "stop", "_why": "music from frame 0: upside down over the fairground, the scream, the soda; stops after 'Not even Gus'"},
+  {"from": 309, "mood": "mystery", "_why": "'You see': straight on, the track bends it round, the seat shoves"},
+  {"from": 493, "mood": "silence", "_why": "held breath for the number: only the wind, the needle and its bell on 'twenty'"},
+  {"from": 572, "mood": "theme", "_why": "the bike down the hill; Gus is going faster"},
+  {"from": 670, "mood": "mystery", "_why": "the seat pushes him like his couch; the harness"},
+  {"from": 840, "mood": "finale", "_why": "the bucket trick in the garden; button after 'slow'"}
+ ],
+ "dips": [],
+ "sfx": {}
+}

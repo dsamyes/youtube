@@ -1,0 +1,21 @@
+# word@frame at 30 fps (frame = start of the word); written by toon/voice.py, do not edit
+line  1  frames 0..103
+   You@0 can't@2 fall@10 out@20 of@22 a@25 roller@26 coaster@38 loop.@50 Gus@68 screams@75 anyway.@90
+line  2  frames 107..218
+   He's@107 upside@111 down,@125 high@135 over@145 the@150 fairground.@152 His@182 wife@187 sips@195 her@203 soda.@206
+line  3  frames 222..307
+   Not@222 a@226 drop@227 spills.@236 Nothing@257 falls.@266 Not@281 even@287 Gus.@295
+line  4  frames 311..492
+   You@311 see,@313 the@320 train@323 wants@334 to@341 fly@343 straight@352 on.@361 The@383 track@386 bends@395 it@406 round,@408 so@421 the@425 seat@428 keeps@436 shoving@445 him,@455 even@470 at@477 the@480 top.@482
+line  5  frames 495..569
+   And@495 up@498 there,@502 it@515 only@518 takes@527 twenty@538 miles@546 an@558 hour.@561
+line  6  frames 572..619
+   That's@572 a@578 bike@579 rolling@590 down@602 a@608 hill.@609
+line  7  frames 623..790
+   Gus@623 is@629 going@633 faster.@642 So@670 upside@675 down,@689 his@703 seat@707 pushes@716 him@727 almost@731 as@743 hard@746 as@758 his@761 couch@765 at@777 home.@779
+line  8  frames 793..838
+   The@793 harness@795 is@811 just@816 the@824 backup.@826
+line  9  frames 842..971
+   It's@842 the@847 bucket@849 trick.@858 Swing@879 a@887 bucket@889 of@899 water@902 over@913 your@918 head,@923 fast,@930 and@944 you@948 stay@951 dry.@959
+line 10  frames 975..1031
+   At@975 home,@978 Gus@988 tries@993 it.@1006 Too@1012 slow.@1018

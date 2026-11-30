@@ -255,6 +255,25 @@
    "status": "published",
    "youtube_id": "Ue0h_UQZCeA",
    "publish_at": "2026-11-30T15:00:00Z"
+  },
+  {
+   "id": "roller-coaster-loop",
+   "date": "2026-11-30",
+   "title": "Why You Can't Fall Out of a Roller Coaster Loop",
+   "topic": "Gus hangs upside down at the top of a roller coaster loop and screams while his wife's soda does not spill: the track bends the train round, so the seat keeps pushing on the rider even at the top; a loop whose top curves with a radius of 8 m needs only sqrt(g r) = 20 mph there (a bike rolling down a hill), and at 27 mph the seat pushes with 0.84 of his weight, almost as hard as his couch; the harness is the backup; it is the bucket-of-water trick, which Gus then tries at home too slowly",
+   "hero": "Gus",
+   "places": [
+    "ride",
+    "loop",
+    "aside",
+    "garden"
+   ],
+   "trend": "topic_bank: roller-coaster-loop (editorial pick on the channel's line); today's trend file has no fresh everyday row that is not an advert, a game, a film or already made; the 'science explained' rows that pull are small channels' why-this-danger explainers",
+   "bank_id": "roller-coaster-loop",
+   "format": "v2",
+   "status": "published",
+   "youtube_id": "PySmu-pgR6U",
+   "publish_at": "2026-12-01T15:00:00Z"
   }
  ]
 }

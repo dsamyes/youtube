@@ -1,0 +1,88 @@
+{
+ "voice": "kokoro-v1.0:am_michael@1.2",
+ "duration_s": 34.38,
+ "words": 123,
+ "wps": 3.58,
+ "lines": [
+  {
+   "line": 1,
+   "text": "You can't fall out of a roller coaster loop. Gus screams anyway.",
+   "s": 0.0,
+   "e": 3.434,
+   "words": 12,
+   "wps": 3.49
+  },
+  {
+   "line": 2,
+   "text": "He's upside down, high over the fairground. His wife sips her soda.",
+   "s": 3.554,
+   "e": 7.278,
+   "words": 12,
+   "wps": 3.22
+  },
+  {
+   "line": 3,
+   "text": "Not a drop spills. Nothing falls. Not even Gus.",
+   "s": 7.398,
+   "e": 10.242,
+   "words": 9,
+   "wps": 3.16
+  },
+  {
+   "line": 4,
+   "text": "You see, the train wants to fly straight on. The track bends it round, so the seat keeps shoving him, even at the top.",
+   "s": 10.362,
+   "e": 16.396,
+   "words": 24,
+   "wps": 3.98
+  },
+  {
+   "line": 5,
+   "text": "And up there, it only takes twenty miles an hour.",
+   "s": 16.516,
+   "e": 18.96,
+   "words": 10,
+   "wps": 4.09
+  },
+  {
+   "line": 6,
+   "text": "That's a bike rolling down a hill.",
+   "s": 19.08,
+   "e": 20.644,
+   "words": 7,
+   "wps": 4.48
+  },
+  {
+   "line": 7,
+   "text": "Gus is going faster. So upside down, his seat pushes him almost as hard as his couch at home.",
+   "s": 20.764,
+   "e": 26.328,
+   "words": 19,
+   "wps": 3.41
+  },
+  {
+   "line": 8,
+   "text": "The harness is just the backup.",
+   "s": 26.448,
+   "e": 27.962,
+   "words": 6,
+   "wps": 3.96
+  },
+  {
+   "line": 9,
+   "text": "It's the bucket trick. Swing a bucket of water over your head, fast, and you stay dry.",
+   "s": 28.082,
+   "e": 32.396,
+   "words": 17,
+   "wps": 3.94
+  },
+  {
+   "line": 10,
+   "text": "At home, Gus tries it. Too slow.",
+   "s": 32.516,
+   "e": 34.38,
+   "words": 7,
+   "wps": 3.76
+  }
+ ]
+}

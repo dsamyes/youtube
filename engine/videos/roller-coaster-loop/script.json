@@ -1,0 +1,17 @@
+{
+  "id": "roller-coaster-loop",
+  "title": "Why You Can't Fall Out of a Roller Coaster Loop",
+  "voice": {"provider": "kokoro", "voice": "am_michael", "speed": 1.2, "gap_s": 0.12},
+  "lines": [
+    "You can't fall out of a roller coaster loop. Gus screams anyway.",
+    "He's upside down, high over the fairground. His wife sips her soda.",
+    "Not a drop spills. Nothing falls. Not even Gus.",
+    "You see, the train wants to fly straight on. The track bends it round, so the seat keeps shoving him, even at the top.",
+    "And up there, it only takes twenty miles an hour.",
+    "That's a bike rolling down a hill.",
+    "Gus is going faster. So upside down, his seat pushes him almost as hard as his couch at home.",
+    "The harness is just the backup.",
+    "It's the bucket trick. Swing a bucket of water over your head, fast, and you stay dry.",
+    "At home, Gus tries it. Too slow."
+  ]
+}

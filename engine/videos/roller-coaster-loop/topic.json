@@ -1,0 +1,26 @@
+{
+ "id": "roller-coaster-loop",
+ "question": "When the roller coaster goes upside down, why don't I fall out?",
+ "answer_in_one_line": "Because the track keeps bending the train round, the seat keeps pushing on you even at the top: this loop only needs twenty miles an hour up there, a bike rolling down a hill, and the train is faster, so upside down the seat pushes almost as hard as your couch; the harness is the backup.",
+ "trend_basis": [
+  {
+   "source": "topic_bank",
+   "evidence": "roller-coaster-loop: editorial pick on the channel's line (a fear everyone has had in the queue); no small-channel data collected yet."
+  },
+  {
+   "source": "youtube_shorts",
+   "evidence": "No fresh everyday 'what if you' row today: the top of the list is adverts ('Comment ... if you want one'), a giant channel's stunt, GTA 6, film and superhero what-ifs; the one real everyday row ('What If You Dug a 60-Foot Pool in Your Backyard?', 2.97M views/day) is a topic already made (pool-100-feet-deep). Under 'science explained' the two rows that pull are danger-of-a-thing explainers from small channels ('Never Run From A Fallen Power Line', 1,310 subscribers, 312k views/day; 'Why Empty Oil Tankers Are More Dangerous', 11.7k subscribers, 502k views/day): 'why this frightening thing does or does not get you', with a statement title, is the kind of question that wins this week. So the topic comes from the bank."
+  },
+  {
+   "source": "own_channel",
+   "evidence": "'Why Quicksand Can't Swallow You' (format v2, statement title) made 1,468 views in its first 0.9 days, 1,668 views/day against 68 to 601 for the 66-second shorts: the 'Why You Can't ...' statement about a fear of the viewer's own is kept."
+  }
+ ],
+ "why_this_one": "A place almost everybody has queued for and a fear everybody has had there; the viewer's own body is at stake; the danger reads in one picture with the sound off (a man hanging upside down under a coaster rail, the fairground far below); the title is a plain statement a child understands; and one number carries the answer (twenty miles an hour, a bike down a hill). It is the first unused tier-A entry of the bank outside the clusters of the last two episodes (beach, car).",
+ "rejected": [
+  "the week's top rows of the trend file: adverts, GTA 6, film and superhero what-ifs, a time-travel hypothetical on a giant channel: not this channel's line",
+  "the pool and digging row: made on 2026-11-28 (pool-100-feet-deep)",
+  "'Never Run From A Fallen Power Line': a real electrical danger a child could walk into; the film would be safety advice about a deadly thing, so the theme (why a feared thing does not get you) is taken and the topic is not",
+  "'What Happens If You Lie Down In Front Of A Plane ...' and the other GTA rows: games, and things nobody should copy"
+ ]
+}
